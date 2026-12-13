@@ -188,13 +188,20 @@ public class LodString {
   }
 
   private static String stripLeadingSpeakerJunk(final String s) {
+    if(s.startsWith("{")) {
+      return s;
+    }
     final int nl = s.indexOf('\n');
     if(nl <= 0) {
       return s;
     }
     int firstLetter = -1;
     for(int i = 0; i < nl; i++) {
-      if(Character.isLetter(s.charAt(i))) {
+      final char ch = s.charAt(i);
+      if(ch == '{') {
+        return s.substring(i);
+      }
+      if(Character.isLetter(ch)) {
         firstLetter = i;
         break;
       }
