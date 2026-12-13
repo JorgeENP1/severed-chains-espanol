@@ -483,7 +483,6 @@ iate\nOh, feisty feisty.\nIt's the worst kind of POW,\nbut the best kind of feed
 {a500}Lavitz!\nGet'em before they make a noise!	{a500}¡Lavitz!\n¡Cógelos antes de que hagan ruido!
 {a500}Yeah!	{a500}¡Sí!
 {b000}Who is it!?	{b000}¿Quién es?
- ( , Dart\n{a500}That voice!!	{a500}¡Esa voz!
  ) . Dart\n{a500}Is that Shana!?\nIt's me!!	{a500}¿Es Shana?\n¡Soy yo!
 {a500}Dart!?\nIs that you Dart!?	{a500}¿Dart?\n¿Eres tú, Dart?
  @ . Dart\n{a500}Yes it is me!!\nI'm here to rescue you!!	{a500}¡Sí, soy yo!\n¡He venido a rescatarte!
@@ -1399,7 +1398,6 @@ B ? Yeah	 J % Sí
 % , dummy_c081_0_60	1 ! dummy c!6- ! 4!
 % , dummy_c081_0_61	1 ! dummy c!6- ! 4-
 {a500}Lavitz, next time you come home,\nplease stay longer. I want to\nhave a meal together again.	{a500}Lavitz, la próxima vez que \nvengas a casa quédate más tiempo.\nQuiero que volvamos a comer juntos.
-{b000}Let's have a meal\ntogether again.	{b000}Tenemos que volver a comer juntos.
  * . dummy_c081_1_50	I ! dummy c!6- - 3!
 % , dummy_c081_1_51	1 ! dummy c!6- - 3-
 % , dummy_c081_1_60	1 ! dummy c!6- - 4!
@@ -1407,8 +1405,6 @@ B ? Yeah	 J % Sí
 {a500}You are still busy with your\nmission? Oh well, I understand.	{a500}¿Seguís ocupados con vuestra misión?\n¡Ah!, bueno, lo comprendo.
 {b000}Let's have a meal together again.	{b000}Tenemos que volver a comer juntos.
 {a500}Thanks to you, we are saved.	{a500}Vosotros nos habéis salvado.
-{b000}I will never forget your\nkindness.	{b000}Jamás olvidaré vuestra bondad.
-{a500}Oh, everyone! Thank you\nvery much!	{a500}¡Ah, chicos! ¡Muchas gracias!
 {b000}We can live in such a great house!\nIts like a dream!	{b000}¡Podemos vivir en esta casa tan\nbuena! ¡Es como un sueño!
 {a500}I am very lucky to be\ntaken care of by your mother.	{a500}Tengo mucha suerte de que\nme cuide tu madre.
 {b000}... I hope\nmy boy calms down soon too.	{b000}... espero...\nque mi cuerpo se calme pronto.
@@ -1549,7 +1545,6 @@ q . g Hmm, you are the brave man\nfrom {a705}Seles{a700}.\nBut this is the chamb
 {a500}No matter who you are facing,\na knight must not retreat even a\nstep!	{a500}¡Te enfrentes a quien te enfrentes,\nun caballero no debe retroceder\nni un paso!
 {b000}Indeed the dragon is fearful!\nHowever, you have to overcome your\nfear, or you will lose without any\nhope or chance!	{b000}¡Claro que el dragón da miedo!\n¡Pero debes superar el miedo o\nperderás sin ninguna esperanza!
 {a500}Everything *huff, huff*\nis ... under control in the castle.	{a500}Todo... está... bajo control\nen el castillo.
-{b000}Everything *huff, huff* is,\nunder control *huff, huff*.	{b000}Todo... está... bajo control...
 {b000}We are making armor for knights.\nWe imbue them with our heart so that\nthey can come back alive!	{b000}Estamos haciendo una armadura.\nLa impregnaremos con nuestro corazón\npara que los caballeros vuelvan.
 {a500}Everything is under control in\nthe castle. But I wonder how long it\nwill last.	{a500}Todo está bajo control en el \ncastillo, pero me pregunto cuánto\ndurará.
 {a500}No matter how much we practice\nour sword *huff huff* Humans are\nno match ... for a dragon!	{a500}Por mucho que practiquemos con\nla espada... los humanos no somos \nrival ... ¡para un dragón!
@@ -1673,7 +1668,6 @@ C · dummy_C091_4_60	E " dummy C!7- 2 4!
 {a500}One more push for the victory of\nBasil!\nPlease stand firm!	{a500}¡Un empujón más para la victoria de\nBasil!\n¡Manteneos firmes!
 {b000}Basil's victory is close at hand!	{b000}¡La victoria de Basil está cerca!
 {a500}If Basil continues to have an\nedge over the enemy, we might be\nvictorious.	{a500}Si Basil sigue sacando ventaja\nal enemigo, puede que venzamos.
-{b000}These 20 years of war will end\nsoon!	{b000}¡La guerra acabará pronto!
 {a500}After the war, I would like to\nlive in a peaceful country.	{a500}Después de la guerra me gustaría\nvivir en un país pacífico.
 {b000}A country without war ...\nKing Albert can make it come true.	{b000}Un país sin guerras. El Rey\nAlbert puede hacerlo realidad.
 D . dummy_C091_5_60	E " dummy C!7- 3 4!
@@ -1770,7 +1764,6 @@ C · dummy_C091_7_60	K # dummy C!7- 5 4!
 {b000}We will protect the future of\nthis country!	{b000}¡Protegeremos el futuro de  \neste país!
 {a500}We wrote a song about you.\nI wish I could have Sir Lavitz\nlisten to the song.	{a500}Hemos escrito una canción sobre\nvosotros. Ojalá Sir Lavitz  pudiese\nescucharla.
 {b000}"Four warriors dare to face\nthe dragon from antiquity.\nTheir courage made the dragon\nbeg for death and it returns\nto the mother earth."	{b000}"2 guerreros osaron luchar contra el\nDragón del pasado. Su valor hizo\nque el Dragón suplicase fallecer\ny a la madre tierra volver".
-{b000}It's a strange looking\ninstrument.	{b000}Qué instrumento tan extraño.
 {b000}Why is there a cupboard in such a\nplace?	{b000}¿Por qué hay una alacena en un sitio\nasí?
 {b000}What is this!?	{b000}¿Qué es esto?
  Lavitz\nI am the head of the First\nKnighthood, Lavitz Slambert.\nI am back from the field.	 Lavitz\nSoy el jefe de la Primera \nCaballería, Lavitz Slambert.\nHe vuelto.
@@ -1960,7 +1953,6 @@ A · Kaiser\nI want to ask both of you\nto guard the back gate.\nIt's at the end
 {a500}I heard that Sandora not only has\na Dragon, but it also has one of the\nlegendary {a705}Gigantos{a700},\nand I heard he is a pretty strong\nwarrior.	{a500}Dicen que Sandora no sólo tiene un\nDragón, sino que además tiene a uno\nde los legendarios {a705}Gigantos{a700}, y dicen\nque es un guerrero muy fuerte.
 {b000}His name is {a705}Kongol{a700}.\nGigantos are powerful and tough.\nThey are a troublesome enemy.	{b000}Se llama {a705}Kongol{a700}.\nLos Gigantos son poderosos y duros.\nSon un enemigo muy peligroso.
 {a500}This pendant is an amulet that my\ndaughter gave to me.	{a500}Este pendiente es un amuleto que  \nme dio mi madre.
-{b000}With this, I will come back\nalive.	{b000}Con esto volveré con vida.
 {a500}Doel is a dominator who enjoys\nmanipulating his country and people!\nWe cannot hand over our Serdio to\nhim!	{a500}¡Doel es un dominador que disfruta\nmanipulando su país y su gente! ¡No\npodemos entregarle nuestro Serdio!
 {b000}King Albert is a decent man and\nshould be the true king!	{b000}¡El Rey Albert es un hombre decente\ny debería ser nuestro verdadero rey!
 {b000}"Silver Dragon Inn\nfor your relaxation"	{b000}"Posada del Dragón de Plata\npara su relajación"
@@ -2019,7 +2011,6 @@ C · Rose\nI won't teach you how to fight\nanymore.	 E # Rose\nYa no te enseñar
 {a500}I lost my girlfriend.\nShe joined the defenses, as a\nknight too.	{a500}He perdido a mi novia.\nTambién estaba ayudando a las \ndefensas.
 {b000}I regret I couldn't protect my\ngirlfriend. It's sad!!	{b000}Lamento no haber podido proteger\na mi novia. ¡Qué triste!
 {a500}Kongol is alive and there is a\ndragon too. I wonder if we can\nreally win.	{a500}Kongol está vivo y también hay un\nDragón. ¿Podremos ganar?
-{b000}I wonder if we can really defeat\nthe Sandora.	{b000}¿Podremos derrotar a Sandora?
 {a500}If we defend {a705}Hoax{a700} to the\nlast man, we will be in bad shape.	{a500}Si defendemos {a708}Hoax{a700} \nhasta el último hombre, quedaremos \nmuy tocados.
 {b000}If they attack us again, I\nwonder if we can stand up to them.	{b000}Si vuelven a atacarnos, no sé si\npodremos hacerles frente.
 {a500}With Mr. Dart, the Imperial\nSandora are no match for us!	{a500}¡Con Dart, el Imperio\nSandora no es rival!
@@ -2043,7 +2034,6 @@ C · Rose\nI won't teach you how to fight\nanymore.	 E # Rose\nYa no te enseñar
 {a500}We have almost no hope for King\nAlbert because he is confined in\n{a705}Hellena{a700}.	{a500}Casi no hay esperanza por el\nRey Albert porque está confinado en \n{a708}Hellena{a700}.
 {b000}Oh my god ...\nKing Albert....	{b000}Dios mío ...\nRey Albert....
 {a500}I never imagined they would use\nthe entire knighthood to invade\n{a705}Bale{a700}. Ah, God!	{a500}Nunca imaginé que usarían toda  \nla caballería para invadir \n{a708}Bale{a700}. ¡Ah, Dios!
-{b000}I wonder if my family in {a705}Bale\n{a700}is safe.	{b000}¿Estará a salvo mi familia de {a708}Bale{a700} ?
 {a500}Sandora has taken {a705}Bale\n{a700}as a hostage ... that's why they are\nnot taking any action now.	{a500}Sandora ha tomado {a708}Bale\n{a700}como rehén... por eso no hemos\npasado a la acción.
 {b000}If we take any action, probably\n{a705}Bale{a700} will be...!	{b000}Si pasamos a la acción,\nprobablemente {a708}Bale{a700} será...
 {a500}I heard King Albert is alive!	{a500}¡Dicen que el Rey Albert está vivo!
@@ -2062,7 +2052,6 @@ C · Rose\nI won't teach you how to fight\nanymore.	 E # Rose\nYa no te enseñar
 {b000}The spirit we got from Lavitz....\nPlease see us through this!	{b000}¡El espíritu que nos ha dado\nLavitz nos sacará de ésta!
 {a500}The war is over, but we still\nhave a threat to this town. It's\nthose animals in the next forest.	{a500}La guerra ha terminado, pero aún\nhay una amenaza contra el pueblo.\nSon los animales del bosque cercano.
  ~ ~ ~ ~ ~ ~ Knight A\nIt was super!!	 6 6 6 6 6 6 Caballero A\n¡Fue increíble!
-{a500}I think we should get out of\ntown.	{a500}Quizá deberíamos salir del pueblo.
 {b000}But once he's decided, he won't\nlisten to me.	{b000}Pero cuando toma una decisión, ya\nno me hace caso.
 {a500}He pushed himself for such a\nsilly reason!\nIt would have been pointless if he\ndied!	{a500}¡Se ha tirado por una razón\nestúpida!\n¡Habría sido ridículo que muriese!
 {b000}I didn't care about the house.\nI just want my loved one to be\nalive.\nBut he is...?	{b000}La casa me daba igual.\nSólo quería que mi amado viviese.\nPero está...
@@ -2075,7 +2064,6 @@ C · Rose\nI won't teach you how to fight\nanymore.	 E # Rose\nYa no te enseñar
 {a500}Being alive may be painful.\nBut at least we can feel happiness\nbecause we are alive.	{a500}Estar vivos puede ser doloroso,\npero al menos podemos estar\ncontentos por estar vivos.
 {b000}We should be happy just being\nalive.	{b000}Deberíamos estar contentos sólo\npor estar vivos.
 {b000}In the cinders....	{b000}Entre las cenizas....
-{b000}Somehow, it warms me up even my\nheart.	{b000}Me calienta hasta el corazón.
 {b000}It seems that someone who was\nin a hurry brought them in. It\nisn't organized yet.	{b000}Al parecer, los ha traído \nalguien con prisa.\nAún no está organizado.
 {a500}Now the defense for my house is\nperfect!	{a500}¡Ahora la defensa de mi casa es\nperfecta!
 {b000}I will protect this house no\nmatter what!	{b000}¡Protegeré esta casa pase lo que \npase!
@@ -2147,7 +2135,6 @@ E : Kaiser\nOh! You are the famous guy who\nrescued Lavitz!\nI am Kaiser, the he
 {a500}We appreciate the help of the\ntwo of you.	{a500}Os agradecemos \nvuestra ayuda.
 {b000}Together, let's stand firm for\nthe unification of Serdio!	{b000}¡Juntos nos mantendremos firmes\nen la unificación de Serdio!
 {a500}The taste of a meal affects a\nknight's motivation. We are counting\non you, Shana.	{a500}El sabor de la comida afecta a \nla motivación de un caballero.\nContamos contigo, Shana.
-{b000}By the way, I am not fussy about\nfood.	{b000}Por cierto, yo como de todo.
 {b000}Swords are stored here.\nAll of these are of good quality.	{b000}Aquí hay espadas guardadas.\nTodas son de buena calidad.
  Lavitz\nKaiser! Long time no see!	 Lavitz\n¡Káiser! ¡Cuánto tiempo!
 {b000}{a708}Master of the Hotel\n{a700}It's 10G for a rest.\nWalk away.\nTake a rest	{b000}Posadero\nSon {a708}-!{a700} una siesta.\nTe vas.\nDescansas
@@ -2157,7 +2144,6 @@ E : Kaiser\nOh! You are the famous guy who\nrescued Lavitz!\nI am Kaiser, the he
 {a500}Oh.\nI wish I could go shopping in\n{a705}Lohan{a700}.	{a500}Ah.\nOjalá pudiese ir de compras a\n{a708}Lohan{a700}.
 8 · But the Marsa road on the way to\n{b000}{a705}Lohan{a700} is blockaded by\nimperial soldiers.	D # Pero el camino de Marsa que lleva a\n{b000}{a708}Lohan{a700} está cortado por\nsoldados imperiales.
 {b000}It is not a time to be lying in\nbed.	{b000}No es momento para estar tirado\nen la cama.
-{b000}It seems to be used as a storage\nroom.	{b000}Parece que se usa como almacén.
 Midwife Gilda\nWell, well.\nWe have guests.	Comadrona Gilda\nVaya, vaya.\nTenemos huéspedes.
 % · Dart\nMy name is Dart.\nI am joining in the defense\nof {a705}Hoax{a700} for a while.	 4 # Dart\nMe llamo Dart.\nMe he unido a la defensa\nde {a708}Hoax{a700} por un tiempo.
  6 : Midwife Gilda\nAnd both of you.\nWhen are you having your baby?	? $ Comadrona Gilda\nY vosotros,\n¿cuándo vais a tener un bebé?
@@ -2420,12 +2406,10 @@ C : Lavitz\nThe man who used to be\nmy father's best man!!	 G $ Lavitz\n¡Antes 
 {b000}This town is a town of merchants.\nI heard you can find almost any rare\nthing here. I don't know if it is\ntrue though.	{b000}Este pueblo es de mercaderes. Dicen\nque aquí puedes encontrar cualquier\ncosa extraña. No sé si es verdad.
 {a500}We have a merchant guild in this\ntown and they are managing things.	{a500}Tenemos un sindicato de mercaderes\nen el pueblo que se ocupa de todo.
 {b000}It is a merchant town run by\nmerchants. That's why this town is\nso busy.	{b000}Es un pueblo de mercaderes gobernado\npor mercaderes. Por eso el pueblo\nes tan bullicioso.
-{a500}I can go back to the hotel without\ngetting lost!	{a500}¡Sé volver al hotel sin perderme!
 {b000}Up the stairs first, and then\nall the way back. Then I can find\nthe hotel!	{b000}¡Primero subes las escaleras, luego\nvas al fondo y ahí está el hotel!
 {b000}This town is a town run by\nmerchants. I heard you can find\nalmost any rare thing here. I don't\nknow if it is true though.	{b000}Este pueblo es de mercaderes. Dicen\nque aquí puedes encontrar cualquier\ncosa extraña.No sé si es verdad.
 {a500}This town is an unaligned town\nof merchants. We don't favor either\nBasil or Sandora, at least we\nthought so.	{a500}Este pueblo es un de mercaderes no\ncomprometido. No somos partidarios\nni de Basil ni de Sandora,\no al menos eso creíamos.
 {b000}King Albert is safe now, but {a705}Bale\n{a700}is in such a mess.	{b000}El Rey Albert ya está a salvo, \npero{a708}Bale{a700} está destrozado.
-{a500}I can go back to the hotel\nwithout getting lost!	{a500}¡Sé volver al hotel sin perderme!
 {b000}This town is a town run by\nmerchants. I heard you can find\nalmost any rare thing here. I\ndon't know if it is true though.	{b000}Este pueblo es de mercaderes. Dicen\nque aquí puedes encontrar cualquier\ncosa extraña. No sé si es verdad.
 {a500}This town is an unaligned city\nmanaged by a merchant guild. That's\nwhy all the residents are merchants.	{a500}Este pueblo es un pueblo no\ncomprometido y gobernado por un\nsindicato de mercaderes. Por eso\ntodos los habitantes son mercaderes.
 {a500}You already know the hotel is in\nthe back of the town, right?	{a500}Ya sabéis que el hotel está al \nfondo del pueblo, ¿no?
@@ -2513,7 +2497,6 @@ C : Lavitz\nThe man who used to be\nmy father's best man!!	 G $ Lavitz\n¡Antes 
 {a500}Business is slow recently and I\nhaven't made any profit. Everything\nis Emperor Doel's fault!	{a500}Hay poco negocio últimamente \ny no gano nada. ¡Todo es culpa del\nEmperador Doel!
 {b000}Come on, why don't you buy\nsomething? Think of this as\ncharity.	{b000}Vamos, ¿por qué no compráis \nalgo? Hacedlo por caridad.
 {a500}{a705}Bale{a700} is still under attack\nby imperial soldiers, isn't it?	{a500}{a708}Bale{a700} sigue atacada por \nsoldados imperiales, ¿no?
-{b000}I wonder if my friend from {a705}Bale\n{a700}is doing okay.	{b000}¿Estará bien mi amigo de{a708}Bale{a700} ?.
 {a500}Although it is the imperial capital,\n{a705}Kazas{a700} is a really scary place.	{a500}Aunque es la capital imperial, \n{a708}Kazas{a700} es un sitio que da miedo.
 {b000}On the streets of {a705}Kazas{a700}, there\nare always really scary looking\nwarriors walking around. I heard\nthey are really horrible.	{b000}En las calles de {a708}Kazas{a700}, \nsiempre hay guerreros que dan miedo.\nDicen que son realmente horribles.
 {a500}This slow business ... I wonder\nhow long it will last.	{a500}Esta mala racha... ¿Cuánto \ndurará?
@@ -2525,7 +2508,6 @@ C : Lavitz\nThe man who used to be\nmy father's best man!!	 G $ Lavitz\n¡Antes 
 {a500}The war is over and at last\nbusiness is picking up.	{a500}La guerra ha terminado y \npor fin está despegando el negocio.
 {b000}I am sick and tired of war.\nThere is no profit for the decent\nmerchants like us.	{b000}Ya estoy harto de la guerra.\nEs un desastre para los mercaderes\ndecentes como nosotros.
 {a500}Is that true? {a705}Bale{a700} was\noccupied by imperial forces!?	{a500}¿Es cierto? ¿{a708}Bale{a700} está ocupado\npor las fuerzas imperiales?
-{b000}I wonder if my friend from {a705}Bale\n{a700}is okay.	{b000}¿Estará bien mi amigo de {a708}Bale{a700} ?
 {a500}I heard King Albert, of the\nKingdom of Basil, is held captive\nin {a705}Hellena Prison{a700}. Will\nthe war be over soon?	{a500}Dicen que el Rey Albert, del \nReino de Basil, está preso en la\n{a708}Prisión Hellena{a700}. ¿Acabará \npronto la guerra?
 {b000}War boils down to the actions at\nthe end. I wonder if peaceful\nmeasures are just a dream.	{b000}Al final la guerra se reduce\na los actos. Me pregunto si las \nmedidas pacíficas son sólo un sueño.
 {a500}People continue to live and\ncome to this town for shopping.\nThat's enough for us, merchants.	{a500}La gente sigue viviendo y viene \na este pueblo de compras. Con eso \nnos basta a los mercaderes.
@@ -2567,7 +2549,6 @@ C : Lavitz\nThe man who used to be\nmy father's best man!!	 G $ Lavitz\n¡Antes 
 {b000}I am such a sinful guy, making\nan unknown lady fall in love with\nme.	{b000}Soy un pecador. Hago que una \ndesconocida se enamore de mí.
 {a500}Have a drink, but don't get\nfoolish. No drinking under 21.\nIt's common sense.	{a500}Tomaos una copa, pero sin tonterías.\nProhibido beber a menores\nde 0- años. Es de sentido común.
 {a500}Hey brother!\nHow 'bout this pendant\nfor your sweetheart!	{a500}¡Eh, hermano!\n¿Qué tal este pendiente para\ntu amorcito?
-{a500}The roof belongs to\neverybody.	{a500}El techo es de todos.
 {b000}Walk quietly\non the roof.\nYou can hear it all the way\ndownstairs.	{b000}Camina sin hacer ruido\npor el techo. Se oye hasta \nabajo.
 {a500}That grandma always comes here and\ncomplains.	{a500}Esa abuela siempre viene \naquí y se queja.
 {b000}She acts that way but in reality\nshe likes this town. I feel it ...\nsomehow.	{b000}Se porta así, pero en realidad le \ngusta este pueblo. Lo noto ... \nde alguna forma.
@@ -2616,7 +2597,6 @@ C : Lavitz\nThe man who used to be\nmy father's best man!!	 G $ Lavitz\n¡Antes 
 {b000}{a708}Weapon shop\n{a700}I put my heart into making these.\n{b000}Don't buy.\nBuy something.	{b000}Tienda de armas.\nHe puesto mi corazón en esto.\n{b000}No comprar.\nComprar algo.
 {b000}Dummy	{b000}Dummy
 {a500}How is Shana doing?	{a500}¿Qué tal está Shana?
-{b000}It is good to hear Shana got\nbetter.	{b000}Es bueno saber que Shana está mejor.
 {a500}I visited {a705}Kazas{a700} the other\nday, and warriors were saying that\nthe "Imperial Sandora has a dragon."	{a500}Visité {a708}Kazas{a700} el otro \ndía y los guerreros decían que el \nImperio Sandora tenía un Dragón.
 {b000}The "Imperial Sandora has a dragon."\nI wouldn't be so quick to believe\nit, but when I look at all the\nrecent developments ... maybe its\ntrue.	{b000}El Imperio Sandora tiene un\nDragón. Yo no me lo creería, pero al\nver los últimos acontecimientos...\npuede que sea cierto.
 {b000}It is a little bit small to live\nin but my dream is more important!\nIt's not a big deal!	{b000}Es un poco pequeña para vivir, \n¡pero mi sueño es más importante!\n¡No es para tanto!
@@ -2679,7 +2659,6 @@ C : Lavitz\nThe man who used to be\nmy father's best man!!	 G $ Lavitz\n¡Antes 
 {a500}Dart\nThat's it!	{a500}Dart\n¡Eso es!
 {a500}Dart\nThanks Dabas!	{a500}Dart\n¡Gracias, Dabas!
 {a500}Dabas\nHey!?\nWhat about shopping!?\nThat's all!?	{a500}Dabas\n¡Eh!\n¿Y las compras?\n¿Eso es todo?
-{b000}I don't know how to use any of\nthese.	{b000}No sé cómo usar estas cosas.
 {b000}Oh?\nThis stone is?	{b000}¿Eh?\n¿Qué es esta piedra?
 {a500}Dart\nWhat's so good about an\nunderground adventure?	{a500}Dart\n¿Qué tiene de bueno una\naventura subterránea?
 {a500}Dabas\nOf course it's all about treasure!\nOnce you find something rare,\nyou're hooked! Of course, I would\nenjoy it more if there were no\nnasty monsters.	{a500}Dabas\n¡Es todo por el tesoro!\nCuando encuentras algo único\nte enganchas. Claro que disfrutaría\nmás si no hubiese monstruos.
@@ -3055,7 +3034,6 @@ D ? Reception\nDon't make such a face.\nIf you have money problems,\nI give ya t
 ) , dummy_C173_2_10	2 ! dummy C-51 0 -!
 % , dummy_C173_2_11	1 ! dummy C-51 0 --
 {a500}Magic is the same as a knife.\nIt is a tool for chefs to cook with,\nbut in the hands of a violent guy,\nit can become a weapon.	{a500}La magia es como un cuchillo.\nEs una herramienta para que cocinen\nlos cocineros, pero en manos de un\nviolento puede ser un arma.
-{b000}It is up to the person who uses\nit.	{b000}Depende de la persona que lo use.
 {a500}It seems it will take more time\nfor everybody to become familiar\nwith magic. It is unfortunate\nthough.	{a500}Me parece que la gente va a \ntardar más en acostumbrarse \na la magia. Es una pena.
 {b000}Magic is a wonderful power.\nWe are trying to get everybody\nto understand that	{b000}La magia es un poder \nmaravilloso. Intentamos que\ntodo el mundo lo comprenda.
 {a500}Grrrr, Bowwow!!	{a500}Grrrrr... Buuu...
@@ -3326,7 +3304,6 @@ A . dummy_C179_3_30	 D " dummy C-57 1 1!
 {a500}My mama and papa made up with\neach other at last!	{a500}Mis padres se han reconciliado\npor fin.
 {b000}We shouldn't fight right!	{b000}¡No deberíamos pelearnos!
 {b000}Wow!	{b000}¡Guau!
-{b000}This is a very unnatural stove\nin here.	{b000}Esta estufa es muy rara.
 {b000}"Prospects for Democracy under\nRoyalism", "Political Systems and\nRoyalism", all these books look\ndifficult to read.	{b000}"Proyectos de democracia bajo \nmonarquía", "Sistemas políticos y\nmonarquía"... Todos estos libros\nson difíciles de leer.
 {b000}{a708}Doctor at Clinic\n{a700}The treatment is 20G. Try?\nWalk away\nGet treated	{b000}Médico de la Clínica\nEl tratamiento es {a708}0!{a700}. ¿Lo pruebas?\nTe vas.\nRecibes el tratamiento.
 {a500}Doctor at Clinic\nNo money no treatment.\nI'm sorry, but in order to live,\nwe need money.	{a500}Médico de la Clínica\nSin dinero no hay tratamiento.\nLo siento, pero necesitamos dinero\npara vivir.
@@ -4574,7 +4551,6 @@ A . Dart\nI hope we can fill {a705}Seles\n{a700}with green some day.	 E " Dart\n
 {a500}You know what!?\nThat Princess Emille was an\nimpostor!	{a500}¿Sabéis qué?\nLa Princesa Emille era una\nimpostora
 {b000}Her own family couldn't tell. I\nwonder what kind of trick she used!	{b000}Ni su familia lo había notado. \n¿Qué truco habrá usado?
 {a500}Both princesses are beautiful.\nDon't you think so?	{a500}Ambas Princesas son preciosas.\n¿No os parece?
-{b000}Which princess of the two do you\nlike?	{b000}¿Qué Princesa prefieres?
 {a500}Oh no, we have no room available\nfor today. Can you come back some\nother time? Sorry.	{a500} Oh, no. Hoy no nos queda sitio.\n¿Podéis volver otro día? Lo siento.
 {b000}If you are really in trouble,\nmaybe you can ask to stay at\nsomeone's house.	{b000}Si de verdad tenéis problemas, \npodéis pedirle a alguien que\nos acoja en su casa.
 {b000}She is beautiful, but how can\nyou say she is graceful!?\nIs that really Princess Emille?	{b000}Es preciosa, pero ¿cómo podéis decir\nque es elegante? ¿De verdad es ésa?
@@ -4588,7 +4564,6 @@ A . Dart\nI hope we can fill {a705}Seles\n{a700}with green some day.	 E " Dart\n
 {b000}Gangs make it too dangerous to\ntake this kid through the\n{a705}Barrens{a700}.	{b000}Con las bandas es muy peligroso\nllevar a este niño por las\n{a708}Tierras Yermas{a700}...
 {b000}Oh no, we have no room available\nfor today. Can you come back some\nother time? Sorry.	{b000} Oh, no. Hoy no nos queda sitio.\n¿Podéis volver otro día? Lo siento.
 {a500}I heard the entire castle is at\nthe mercy of selfish Princess\nEmille.	{a500}Dicen que el castillo entero\nestá a merced de la egoísta\nPrincesa Emille.
-{b000}I wonder if this country is gonna\nbe okay.	{b000}¿Podrá resistirlo el país?
 {a500}The Sea Dragon in the Illisa Bay\nis still causing a ruckus. They said\nthe royal ship, the {a705}Queen Fury\n{a700}can go through without being\nbothered by the Sea Dragon.	{a500}El Dragón de Mar de la Bahía \nde Illisa siembra el pánico.\nDicen que el barco real,\nel {a708}Reina Furia{a700} puede pasar sin\npreocuparse del Dragón...
 {b000}The {a705}Queen Fury{a700} can go\nthrough the Illisa Bay, but it is\na royal ship.	{b000}El {a708}Reina Furia{a700} puede \npasar por la Bahía de Illisa...\npero es el barco real.
 {a500}I heard, the gangs are getting\neven stronger.	{a500}Dicen que las bandas están\nmás fuertes aún.
@@ -4637,7 +4612,6 @@ A . Dart\nI hope we can fill {a705}Seles\n{a700}with green some day.	 E " Dart\n
 {b000}Can you talk to him and tell him\nthat too much worrying is bad for\nhis health?	{b000}¿Podéis hablar con él y decirle  \nque preocuparse demasiado es malo \npara su salud?
 {a500}Sometimes it is good to take care\nof plants. You need at least this\nkind of calmness.	{a500}A veces es bueno cuidar de\nlas plantas. Necesitáis al menos\nesta clase de calma.
 {b000}Never lose your balance.	{b000}Nunca perdáis el equilibrio.
-{b000}Keep your balance by taking care\nof plants.	{b000}Nunca perdáis el equilibrio.
 {b000}It has pretty flowers. It is\nwell taken care of.	{b000}Tiene flores bonitas. \nEstá bien cuidado.
 {a500}He protected me and was done in\nby a bandit....	{a500}Me protegió y un bandido lo \nmató....
 {b000}I don't know how I can thank\nhim.	{b000}No sé cómo puedo \nagradecérselo...
@@ -4653,7 +4627,6 @@ A . Dart\nI hope we can fill {a705}Seles\n{a700}with green some day.	 E " Dart\n
 {a500}I feel frustrated that I cannot\ndo anything when there is a girl in\ntrouble!	{a500}¡Me siento frustrado al no poder\nhacer nada cuando hay una chica \nen peligro!
 {b000}I cannot stand seeing a girl in\ntrouble when I cannot do\nanything!	{b000}¡No soporto ver a una chica \nen peligro y no poder hacer nada!
 {a500}I just wanted her to give my baby\na name so that my baby will be\nhappy. But Princess Emille was....	{a500}Sólo quería que le diese a mi bebé\nun nombre para que se alegre,\npero la Princesa Emille estaba...
-{b000}It's not fair, Princess\nEmille.	{b000}No es justo, Princesa Emille.
 {a500}His wound got much better.	{a500}Su herida ha mejorado mucho.
 {b000}I'm glad.	{b000}Me alegro...
 {a500}I heard that there is pandemonium\nin {a705}Donau{a700}.	{a500}Dicen que hay un caos \nen {a708}Donau{a700}.
@@ -4673,7 +4646,6 @@ A . Dart\nI hope we can fill {a705}Seles\n{a700}with green some day.	 E " Dart\n
 {a500}I'll propose to her when I get\nout of the hospital.	{a500} Me declararé a ella cuando \nsalga del hospital...
 {b000}I'll propose to her when I get\nout of the hospital.	{b000} Me declararé a ella cuando \nsalga del hospital...
 {a500}The real Princess Emille would\nlisten to my request. But, I'm a\nlittle worried.	{a500}La verdadera Princesa Emille \nhabría escuchado mi petición... \nPero estoy un poco preocupada.
-{b000}I wonder if she will listen to\nmy request.	{b000}¿Escuchará mi petición?
 {b000}I feel a deep warmth in my\nheart. Is this ... love?	{b000}Siento una profunda alegría en mi\ncorazón... ¿Es esto... amor?
 {a500}Eyie, if it's a girl.\nAl, if it's a boy.\nBoth of them are wonderful names.	{a500}Eie, si es niña...\nAl, si es niño...\nLos dos son nombres maravillosos.
 {b000}Eyie.... Al....\nBoth of them are wonderful names.	{b000}Eie... Al...\nLos dos son nombres maravillosos.
@@ -4774,7 +4746,6 @@ A ! Meru\nWhat are you doin' Fester?	E & Meru\n¿Qué haces, Fester?
 {a500}The Coming of Age ceremony of\nPrincess Emille is starting.	{a500}La Ceremonia de Puesta de Largo \nde la Princesa está empezando...
 {b000}But Princess Emille is acting\nthat way again. I bet that the\nceremony will be a disaster.	{b000}Pero la Princesa Emille está \nrara otra vez. Seguro que la \nceremonia va a ser un desastre...
 {a500}Maybe our faith was not strong\nenough to prevent Princess Emille\nfrom becoming strange.	{a500}A lo mejor nuestra fe ha sido lo\nbastante fuerte para impedir que la\nPrincesa se porte de forma rara.
-{b000}I am going to pray like that\nchild.	{b000}Voy a rezar como un niño.
 {a500}I will keep praying until\nPrincess Emille returns to how she\nused to be.	{a500}Seguiré rezando hasta que la\nPrincesa Emille vuelva a ser como\nera antes.
 {a500}Everything was predetermined by\nthe gods, including the appearance\nof the fake Princess Emille and the\nappearance of the heroes who\ndefeated her!	{a500}¡Todo está predeterminado por los\ndioses, incluida la aparición de la\nfalsa Princesa Emille y la aparición\nde los héroes que la derrotaron!
 {b000}Fate is checkered isn't it!	{b000}El destino es caprichoso, ¿verdad?
@@ -5286,7 +5257,6 @@ A . Dart\nI will.	 C " Dart\nLo haré.
 {a500}The fate of the world is in your\nhands! I'm counting on you heroes!!	{a500}¡El destino del mundo está en \nvuestras manos! Cuento con vosotros.
 {b000}I believe in you!\nI'm counting on you heroes!!	{b000}¡Creo en vosotros!\n¡Cuento con vosotros!
 {a500}I, I already hit my limit.\nBut I wish good luck to you.	{a500}Ya he llegado a mi límite.\nPero os deseo buena suerte.
-{b000}*Huff, huff, wheezy, wheezy*\nGood luck to you.	{b000} Buena suerte.
 {b000}It is the landscape of this area.	{b000}Es el paisaje de esta zona.
 {b000}It's great to have this many\ntargets for sword practice.	{b000}Da gusto tener tantos blancos\npara practicar con la espada.
 {b000}These are all beautiful dresses.\nI've never seen such dresses\nin {a705}Seles{a700}.	{b000}Son todos vestidos preciosos.\nNunca había visto vestidos así en\n{a708}Seles{a700}.
@@ -5763,10 +5733,8 @@ A . Perfect timing.\nThey are in the middle of the\nceremony.	 G " Justo a tiemp
 {b000}I wish there were no gangs.\nI hope somebody helps us.	{b000}Ojalá no hubiese bandas.\nEspero que alguien nos ayude.
 {a500}Since the bandits came, the\nflowers are not doing well.	{a500}Desde que llegaron los bandidos,\nlas flores están muy mal.
 {b000}If you wanna survive in this\ncity, don't mess with us!	{b000}¡Si queréis sobrevivir en esta\nciudad, no os metáis con nosotros!
-{a500}I made the bouquet that Kate\nthrew!	{a500}¡Yo hice el ramo que tiró Kate!
 {b000}I'm good at making bouquets!	{b000}¡Se me da muy bien hacer ramos!
 {a500}I still cannot believe that we\nwere able to kick out the gangs by\nourselves.	{a500}Todavía no me creo que hayamos  \nechado a las bandas nosotros solos.
-{b000}We can be amazing when we get\ntogether.	{b000}Cuando nos unimos, somos asombrosos.
 {a500}Huh? What? Oh my god?\nThe wedding of Lynn and Kate is\nalready over?	{a500}¿Eh? ¿Qué? ¡Dios mío!\n¿La boda de Lynn y Kate ya \nha terminado?
 {b000}Darn, I can't believe that I let\nmyself be late for my friend's big\nday!	{b000}¡Vaya! ¿Cómo he podido \nllegar tarde al gran día de mi\namigo?
 {a500}Welcome to {a705}Donau{a700} the\nflower city!	{a500}¡Bienvenidos a {a708}Donau{a700} la \nCiudad de las Flores!
@@ -5782,7 +5750,6 @@ A . Perfect timing.\nThey are in the middle of the\nceremony.	 G " Justo a tiemp
 {b000}The {a705}Queen Fury{a700} is a source\nof admiration for the men in\nTiberoa! I used to want to become a\nsailor on it!	{b000}¡El {a708}Reina Furia{a700} es \nuna fuente de admiración para los\nhombres de Tiberoa! ¡Yo quería\nser un marinero de ese barco!
 {b000}I'll have a big store filled\nwith lots of flowers!	{b000}¡Tendré una tienda muy grande llena\nde montones de flores!
 {b000}Oh, in the water....	{b000}Ah, en el agua....
-{b000}There is a puddle formed\nin the dent.	{b000}Hay un charco en el abollón.
 {b000}There are flowers everywhere.	{b000}Hay flores por todas partes.
 {b000}What fine flowers. The city's\nname is really true.	{b000}Qué flores tan bonitas. La \nciudad hace honor a su nombre.
  dummy_MES240_AGE	 dummy MES02! AGE
@@ -5823,7 +5790,6 @@ E . It's nothing.	 I " No es nada.
 {a500}The gangs are gone, but a Sea\nDragon is making a mess in Illisa\nBay, so that they cannot put ships\nout to sea.	{a500}Las bandas han desaparecido, pero\nel Dragón de Mar está arrasando la \nBahía de Illisa y no pueden\nsacar los barcos al mar.
 {b000}I want to go to {a705}Fueno{a700}, the\nhot spring town, but I cannot go\nbecause there is no boat service.	{b000}Quiero ir a {a708}Feuno{a700}, la\nciudad de los manantiales, pero no\npuedo ir porque no hay barcos.
 {a500}It's a nice day today. It's\nthe best day for laundry.	{a500}Hoy hace un buen día. Es lo mejor\npara la colada.
-{b000}Nice weather makes me brighten\nup.	{b000}El buen tiempo me anima.
 {a500}Commodore Puler is a sober guy.\nThat's the "man of the sea".	{a500}Comodoro Puler es un hombre sobrio.\nEs un hombre de mar.
 {b000}Commodore Puler is admired by\nthe sailors. I want to become that\nway too.	{b000}El Comodoro Puler es admirado \npor los marineros. Yo también quiero\nser así.
 {a500}I heard the {a705}Queen Fury{a700} is\nback!	{a500}¡Dicen que el {a708}Reina Furia{a700} ha\nvuelto!
@@ -5831,7 +5797,6 @@ E . It's nothing.	 I " No es nada.
 {a500}I wonder who cleaned up the sea?	{a500}¿Quién habrá limpiado el mar?
 {b000}Whether it's on land or\nsea, peace is the best.	{b000}Ya sea en tierra o en mar, \nla paz es lo mejor.
 {a500}This city has a lot of green and\nit makes us feel at ease.	{a500}En esta ciudad hay mucho verde y\neso nos relaja.
-{b000}Having green makes us feel at\nease.	{b000}Tener tanto verde nos relaja.
 {b000}Clean clothes are in it.	{b000}Dentro hay ropa limpia.
 {b000}I can imagine it was hard work to\ncreate such a great gate.	{b000}Me imagino que fue muy duro \nmontar una valla tan grande.
 Hey you, alky!\nHow dare you touch my butt!	¡Eh, tú, cerdo!\n¿Cómo te atreves a tocarme el culo?
@@ -5851,12 +5816,9 @@ B . Are you talking about Dabas'\nShiny Bag?	/ " ¿Te refieres a la Bolsa Brilla
 {a500}I don't know why, but that old\nbag is wandering around over there.	{a500}No sé por qué, pero esa anciana \nestá deambulando por aquí.
 {b000}That old bag is still wandering\naround. I wonder how long she will\nkeep it up. Hee hee hee.	{b000}Esa anciana sigue deambulando.\n¿Cuánto tiempo seguirá así?\nJe, je, je....
 {a500}I am relieved that scary person\nis gone.	{a500}Menos mal que esa persona siniestra\nse ha ido.
-{b000}I wonder if that scary person\nwill be back.	{b000}¿Volverá esa persona siniestra?
 {a500}This is the way to the Mayor's\nhouse. Oh, you guys can pass\nthrough.	{a500}Por aquí se va a casa del Alcalde.\nAh, vosotros podéis pasar.
 {b000}Being a mercenary is not that\neasy. I don't want to deal with\ngangs if I don't have to.	{b000}Ser un mercenario no es tan \nfácil. No quiero tener nada que ver\ncon las bandas si puedo evitarlo.
-{b000}I don't need to be scared when I\ngo through the streets.	{b000}¿Volverá esa persona siniestra?
 {a500}All the grownups got together\nand kicked out the gang!	{a500}¡Todos los adultos se han \nunido y han echado a la banda!
-{b000}I wanted you to see the gangs\nrunning away!	{b000}¡Quería ver huir a las bandas!
 {a500}The scary people are gone and\nthis city has become comfortable.	{a500}Esa gente siniestra se ha ido \ny la ciudad ha quedado tranquila.
 {b000}I can take a walk without\nworrying now.	{b000}Ahora puedo dar un paseo \nsin preocuparme.
 {a500}Lots of boys like the\n{a705}Queen Fury{a700}. I like flowers\nbetter though.	{a500}A muchos chicos les gusta el \n{a708}Reina Furia{a700}. Pero yo prefiero\nlas flores.
@@ -5924,7 +5886,6 @@ A ! Puler\nHmmm!!\nI like that!!	 F & Puler\n¡Hmmm!\n¡Eso me gusta!
 {b000}Finally we can put the ship to\nsea! The great sea is calling us!	{b000}¡Por fin podemos sacar el barco \nal mar! ¡El gran mar nos llama!
 {a500}My daddy, who is working on a\nship came back! We were worried cuz\nwe didn't know where he was!	{a500}Mi padre, que trabajaba en un barco,\nha vuelto. ¡Estábamos preocupados\nporque no sabíamos dónde estaba!
 {b000}My daddy wasn't killed by the Sea\nDragon or Phantom Ship!\nI'm so happy!	{b000}¡Ni el Dragón de Mar ni el barco \nfantasma han matado a mi padre!\n¡Qué alegría!
-{a500}Looking at the sea opens up my\nheart.	{a500}Mirar al mar te abre el corazón.
 {b000}I love the sea.	{b000}Me encanta el mar.
 {a500}I love a sea breeze.\nAlthough it's a little\nsticky.	{a500}Me encanta la brisa del mar.\nAunque es un poco pegajosa.
 {b000}A sea breeze smells\nlike my daddy.\nThat's why I love it!	{b000}La brisa del mar huele\ncomo mi padre.\n¡Por eso me encanta!
@@ -5967,12 +5928,10 @@ Kate\nOh why, did you go Lynn?\nWe are having a wedding soon.\nIt's impossible t
 {b000}There are a lot of daily goods.\nI shouldn't be staring at these.	{b000}Hay muchas mercancías diarias.\nNo debería estar mirando esto.
 {b000}These are not eaten by bugs at\nall. It must be well taken care\nof.	{b000}No tienen ningún bicho. \nHan debido cuidarlo muy bien.
 {b000}It's a nice idea to have this\non the wall.	{b000}Es una buena idea tener esto\nen la pared.
-{b000}The sense of the decorator comes\nthrough.	{b000}Se nota la mano del decorador.
  Kate\nOh why, did you go Lynn?\nWe are having a wedding soon.\nIt's impossible to have a talk\nwith the Gehrichs.	 Kate\nAh, ¿por qué te has ido, Lynn?\nPronto será la boda.\nEs imposible hablar \ncon los Gehrichs.
 {a500}Endure the hardship, overcome\nthe sorrow, and wait for the day\nwhen flowers bloom in our hearts\nagain!	{a500}¡Soportar las penurias, superar \nla tristeza y esperar al día en que \nlas flores vuelvan a abrirse\nen nuestro corazón!
 {b000}Everything is a test given by the\ngods. Take care of each other and\nget through this.	{b000}Todo es una prueba que nos \nponen los dioses. Cuidaos unos de \notros y superad esto.
 {a500}Gangs on the land, Sea Dragons in\nthe sea.... This city is doomed.	{a500}Bandas en tierra, Dragones \nen  el mar.... Esta ciudad está\nperdida.
-{b000}Lord,\nplease help us.	{b000}Señor, ayúdanos, por favor.
 {a500}I don't know why, but gangs come\nhere a lot. They don't have any\nfaith!	{a500}No sé por qué, pero las bandas \nvienen mucho por aquí. ¡No tienen \nninguna fe!
 {b000}Oh. I want to have a quiet\nlife.	{b000}Ah. Yo quiero llevar una \nvida tranquila.
 {a500}It has been one month since we\nreported the damage by bandits.\nNothing happened and nobody came\neither.	{a500}Ha pasado un mes desde que \ndenunciamos los daños de los  \nbandidos. No ha pasado nada ni \nha venido nadie.
@@ -5988,7 +5947,6 @@ Kate\nOh why, did you go Lynn?\nWe are having a wedding soon.\nIt's impossible t
 {b000}You won't understand the\ngreatness of marriage if your are\npessimistic and call it the "grave\nof life".	{b000}No comprenderás la grandeza\ndel matrimonio si eres pesimista y\nlo llamas la tumba de la vida.
 {a500}Hmm, this reminds me of my\nwedding with my wife.	{a500}Hmm... Eso me recuerda \na mi boda con mi mujer.
 {b000}This wedding was better than\nours, although we were more\nhandsome and beautiful than them.\nHa ha ha!	{b000}Esta boda ha sido mejor que\nla nuestra, aunque nosotros éramos\nmás guapos que ellos. ¡Ja, ja!
-{a500}It was a wonderful, good\nwedding.	{a500}Ha sido una boda maravillosa.
 {b000}Lynn and Kate will make a good\ncouple like us.\n*Chuckle*.	{b000}Lynn y Kate harán una buena \npareja, como nosotros.\n*Risita*.
 {a500}It was a fabulous wedding!	{a500}¡Ha sido una boda fabulosa!
 {b000}Oh, I would like to have such\na happy wedding.	{b000}¡Ah, me gustaría tener una boda \ntan alegre!
@@ -6027,7 +5985,6 @@ Kate\nOh why, did you go Lynn?\nWe are having a wedding soon.\nIt's impossible t
 {a500}My brother is not good at talking\nbut he provides good service.\nSo we are doing pretty good\nbusiness.	{a500}A mi hermano no se le da bien\nhablar, pero da un buen servicio, \nasí que el negocio nos va muy \nbien.
 {b000}Our sales advantage is my\nbrother's kindness. We have a\ngood reputation for\nproviding good service.	{b000}Nuestra ventaja en las ventas es \nla amabilidad de mi hermano. Tenemos\nreputación de dar un buen servicio.
 {a500}My brother is not good at\ntalking, but he provides good\nservice. So we are doing pretty\ngood business.	{a500}A mi hermano no se le da bien\nhablar, pero da un buen servicio, \nasí que el negocio nos va muy \nbien.
-{b000}A lot of green makes me feel\ncalm.	{b000}Ver mucho verde me relaja.
 {b000}{a708}Doctor at Clinic\n{a700}Wa, want to be treated? It's 20G.\nWalk away\nGet treated	{b000}Médico de la clínica\n¿Queréis un tratamiento? Son {a708}0!{a700}.\nTe vas.\nRecibes el tratamiento.
 C : Doctor at Clinic\nYou don't have enough money.	 G $ Médico de la clínica\nNo tenéis dinero.
 {b000}{a708}Doctor at Clinic\n{a700}Want to be treated? It's 20G.\nWalk away\nGet treated	{b000}Médico de la clínica\n¿Queréis un tratamiento? Son {a708}0!{a700}.\nTe vas.\nRecibes el tratamiento.
@@ -6040,7 +5997,6 @@ C : Doctor at Clinic\nYou don't have enough money.	 G $ Médico de la clínica\n
  & , Fine.\nWe'll let you, but only today!	 0 ! Bien.\n¡Les dejaremos, pero sólo por hoy!
  9 . Let's go!	 I " ¡Vamos!
 {a500}I don't want to see pa and ma\nflattering gangs anymore.	{a500}No quiero que papá y mamá \nsigan adulando a las bandas.
-{b000}I am sick and tired of this\nlife!	{b000}¡Ya estoy harto de esta vida!
 {a500}My pa and ma and everybody in\nthe city got together and kicked\nout the gang!	{a500}¡Mi padre, mi madre y toda la\nciudad se han unido para echar a \nla banda!
 {b000}I love my strong pa and ma!	{b000}¡Adoro a mis padres, son muy\nfuertes!
 {a500}The {a705}Queen Fury{a700}'s cool!\nBut nobody can beat my pa and ma!	{a500}¡El {a708}Reina Furia{a700} es chulo, pero\nno hay nada mejor que mis padres!
@@ -6817,7 +6773,6 @@ A : King Zior\nI beg of you.\nPlease save the world.	 J # Rey Zior\nOs lo suplic
 {b000}Mr. Haschel.\nWhat should I do\nwhen I ask a girl out?	{b000}Haschel, \n¿qué debo hacer al invitar\na salir a una chica?
 {b000}For my curiosity....\nHow do Gigantos propose?	{b000}Por curiosidad...\n¿Cómo se declaran los Gigantos?
 {b000}Will you do me a favor?\nCould you tell me how to\nreveal your love to a girl?	{b000}¿Me haces un favor?\n¿Puedes decirme cómo declararle\ntu amor a una chica?
-{b000}You, You look really great\ntoday, Miss Meru!	{b000}¡Hoy estás muy guapa, Meru!
 {b000}Are Miss Shana and Mr. Dart\nreally....\nUm, it's nothing.	{b000}¿Están Shana y Dart\nrealmente....?\nHmm... No es nada.
 {b000}As long as my loved one is happy,\nit's enough for me.\nYes, it has to be enough.	{b000}Con que mi amada esté feliz\nme basta. Sí, con eso debe bastar.
 {a500}[He's working hard cleaning.]	{a500}(Está muy ocupado limpiando.)
@@ -7313,7 +7268,6 @@ A : King Zior\nI beg of you.\nPlease save the world.	 J # Rey Zior\nOs lo suplic
 {b000}It's a great day today!!\nWe're gonna have a big haul today!!	{b000}¡Hoy es un gran día!\n¡Hoy traeremos un buen cargamento!
 {a500}Fishing is all about having guts!!\nHaving guts is everything!!	{a500}¡Pescar consiste en tener valor!\n¡Tener valor es todo!
 {b000}Fishing means having guts!!	{b000}¡Pescar significa tener valor!
-{a500}We are deciding the location\nto fish now!!	{a500}¡Estamos decidiendo dónde pescar!
 {b000}Fishing is my first love!!	{b000}¡La pesca es mi primer amor!
 {a500}We got a great breeze!\nIt's gonna be a great haul!	{a500}¡Hay muy buena brisa!\n¡Va a ser un gran cargamento!
 {b000}We'll rake'em in today!	{b000}¡Hoy pescaremos a mansalva!
@@ -7983,7 +7937,6 @@ A · Lisa\nLet me try.	 H # Lisa\nDejadme probar.
 {b000}I now understand how Sister\nEmille felt, very clearly.	{b000}Ahora comprendo perfectamente \ncómo se sentía la Hermana Emille.
 {a500}Admiration turns itself into a\nlove. I remember I had that\nexperience.	{a500}La admiración se convierte en \namor. Recuerdo que a mí me pasó\neso.
 {b000}Love changes people in a\nwonderful way. I am looking\nforward to seeing Princess\nLisa's future.	{b000}El amor cambia a las personas\nde forma maravillosa. Me gustaría \nver el futuro de la Princesa Lisa.
-{a500}I can tell,\nyou will come back safe.	{a500}Sé que volveréis a salvo.
 {b000}You can trust my astrology.\nYou know this, don't you?	{b000}Confiad en mi astrología.\nLo sabéis, ¿no?
 {a500}I believe in everyone's\nsafe return.	{a500}Creo en que todos\nregresaréis a salvo.
 {b000}Please please take care.	{b000}Por favor, cuidaos.
@@ -8006,7 +7959,6 @@ B . Meru\nI feel sorry for him.\nI'm gonna wait with Kongol!	K " Meru\nMe da pen
 9 . Dart\nIt is a portrait of Princess\nEmille.	 / " Dart\nEs un retrato de la Princesa\nEmille.
  ? , Haschel\nWhat was that noise!?	& ! Haschel\n¿Qué ha sido ese ruido?
 0 . Meru\nThere's nobody here!	9 " Meru\n¡Aquí no hay nadie!
-{a500}I cannot believe how\nbad it is....	{a500}Esto es increíble....
 {b000}How could she make this much\nof a mess?	{b000}¿Cómo ha podido \ndesordenarlo tanto?
 {a500}*Phew*\nI cannot get rid of the smell of\nalcoho.	{a500}*Pfff*\nNo consigo librarme del olor a \nalcohol.
 {b000}Oh no!\nThe alcohol stain on the carpet....	{b000}¡Oh, no!\nUna mancha de alcohol en la moqueta.
@@ -8268,10 +8220,8 @@ A ! Kayla\nMr. Dart?\nAre you getting on board\nalready?	F & Kayla\n¿Dart?\n¿V
 {b000}What on earth is going on!?	{b000}¿Qué diablos está pasando?
 {a500}They say there was a flying dragon\nin {a705}Deningrad{a700}!?	{a500}¿Dicen que hay un dragón volador\nen {a708}Deningrado{a700}?
 {b000}Please dragon,\nnever come to this village.	{b000}Por favor, dragón, \nnunca vengas a este pueblo.
-{a500}I wonder if it will destroy\nthis village?	{a500}¿Destruirá este pueblo?
 {b000}It's scary.	{b000}¡Qué miedo!
 {a500}I heard that {a705}Deningrad{a700} was\ndestroyed by the attack of the\ndragon. How dreadful!	{a500}Dicen que {a708}Deningrado{a700} \nha sido destruido por el ataque\nde un dragón. ¡Qué horror!
- 9 ·  hat a dreadful world we are\nliving in.	{b000}Vivimos en un mundo horrible.
 {a500}They say {a705}Deningrad{a700} was completely\ndestroyed by the attack of\nthe dragon.	{a500}Dicen que {a708}Deningrado{a700} ha quedado\ncompletamente destruido por el\nataque del dragón.
 {b000}Commodore Puler was so excited that\nhe will talk to King Zior to\nrequest aid.	{b000}El Comodoro Puler estaba tan\nnervioso que va a hablar con el\nRey Zior para pedirle ayuda.
 {a500}Is it true {a705}Deningrad{a700} was destroyed!?	{a500}¿Es cierto que {a708}Deningrado\n{a700}ha sido destruido?
@@ -8296,7 +8246,6 @@ E ? Queen Theresa must be inside the\ncountry!	K $ ¡La Reina Theresa debe estar
 {b000}It's my dream to sail\non the {a705}Queen Fury{a700}!	{b000}¡Mi sueño es navegar\nen el {a708}Reina Furia{a700}!
 {a500}The Divine Dragon attacked the city\nand Queen Theresa was abducted.\nWe went through a lot.	{a500}El Dragón Divino atacó la ciudad y\nla Reina Theresa fue secuestrada.\nHemos sufrido mucho.
 {b000}In this short period of time,\nwe went though a lot.	{b000}En un periodo muy breve hemos\nsufrido mucho.
-{a500}I am bringing in aid under the order\nof King Zior.	{a500}Traigo ayuda por órden del Rey Zior.
 {b000}We will be busy for a while\nbringing in aid.	{b000}Estaremos ocupados un rato trayendo\nla ayuda.
 {a500}Those calamities were settled,\nbut the moon is still acting\nstrange.	{a500}Las calamidades están superadas,\npero la luna sigue rara.
 {b000}The moon is acting strange,\nI hope nothing bad will happen.	{b000}La luna está rara. Espero\nque no pase nada malo.
@@ -8388,8 +8337,6 @@ F ? Against a Dragon, there is\nnothing we can do.	{b000}Contra un Dragón no \n
 {b000}All right! I'll go to the\n{a705}Evergreen Forest{a700} to look for\nfairies without telling my dad!	{b000}¡Está bien! ¡Iré al\n{a708}Bosque Verde{a700} a buscar\nhadas sin decírselo a mi padre!
 {a500}Oh no, I shouldn't have told him the\nlegend of the\n{a705}Mountain of the Dragon Tomb{a700}.	{a500}Oh, no debí contarle la leyenda de\nla  {a708}Montaña de la Tumba del Dragón{a700}.
 {b000}My son is now insisting that he will\ngo to the\n{a705}Mountain of the Dragon Tomb{a700}.	{b000}Mi hijo insiste ahora en que\na la {a708}Montaña de la Tumba del Dragón{a700}.
-{b000}He is just saying....\nYou think too much!	{b000}Sólo dice... Piensas demasiado.
-{a500}I wanna have a close look\nat a Dragon!	{a500}¡Quiero ver de cerca un Dragón!
 {b000}If I go to the\n{a705}Mountain of the Dragon Tomb{a700},\nI wonder if I can see one!?\nI wanna go there!	{b000}Si voy a la {a708}Montaña de la \nTumba del Dragón{a700},\n¿podré ver alguno? ¡Voy a ir!
 {a500}Of course children should be peppy.\nBut mine is a little too peppy.	{a500}Si, los niños deben ser lanzados.\nPero el mío se pasa un poquito.
 {b000}My son is too peppy.\nI hope he won't get in an\naccident.	{b000}Mi hijo es demasiado lanzado.\nEspero que no se meta en líos.
@@ -8507,11 +8454,9 @@ C ? Resident Knight Harris\nI understand, you are not here\nto overcome the wolf
 {a500}If I went to {a705}Deningrad{a700}....\nOh no, just thinking about it is\nscary enough!	{a500}Si fuese a {a708}Deningrado{a700}....\nOh, no. Sólo pensarlo me da mucho\nmiedo.
 {b000}After {a705}Deningrad{a700}, it might\ncome to this village! Oh my god!	{b000}Después de  {a708}Deningrado{a700}, puede\nque venga a este pueblo. ¡Dios mío!
 {a500}She doesn't believe the dragon\nwas vanquished.	{a500}No se cree que han vencido al\ndragón.
-{b000}Gimme a break and just believe\nit okay!	{b000}Hazme caso y créetelo, ¿vale?
 {a500}W, w, w, who could vanquish\nth, th, the dragon!\nN, n, next will be our village!	{a500}¿Quién ha podido vencer \nal dragón? ¡Ahora le toca a \nnuestro pueblo!
 {b000}It, it, it must be this village\nTh, th the dragon is after!	{b000}¡Debe ser que el dragón \nva a por este pueblo!
 {a500}The Dragon was vanquished!\nI guess it must have been by\nthe Knighthood!?	{a500}¡Han vencido al dragón!\n¡Ha debido ser la caballería!
-{b000}I wonder how they vanquished\nthe Dragon!	{b000}¿Cómo habrán vencido al dragón?
 {a500}She doesn't believe Queen Theresa\nwas abducted.	{a500}No se cree que han secuestrado\na la Reina Theresa.
 {a500}There are a lot of knights at the\n{a705}Crystal Palace{a700}! How is it possible\nto abduct Queen Theresa!	{a500}¡Hay muchos caballeros en el\n{a708}Palacio de Cristal{a700}! ¿Cómo es posible\nque secuestren a la Reina Theresa?
 {b000}It must be made-up that Queen\nTheresa was abducted!	{b000}¡Se han debido enterar de que han \nsecuestrado a la Reina Theresa!
@@ -8880,7 +8825,6 @@ B : Second Sacred Sister Luanna\nWhat did that man do?	 G $ Segunda Hermana Sagr
 9 ? Second Sacred Sister Luanna\nIs he going to bring evil\nto Mille Seseau.\nOh! Is that the Dragon!?	D % Segunda Hermana Sagrada Luanna\n¿Va a traer el mal  \na Mille Seseau?\n¡Ah! ¿Es ése el Dragón?
 6 : Second Sacred Sister Luanna\nPlease see {a705}Queen Theresa{a700}.	E $ Segunda Hermana Sagrada Luanna\nId a ver a la {a708}Reina Theresa{a700}.
 6 . Second Sacred Sister Luanna\nIt seems that we need the\npower of you Dragoons.	E " Segunda Hermana Sagrada Luanna\nAl parecer necesitamos el \npoder de los Dragoons.
-{a500}Do you need to come in to the\ncastle?	{a500}¿Tenéis que entrar en el castillo?
 {b000}Nobody is allowed to come into\nthe castle without a permit.	{b000}Nadie puede entrar en el castillo\nsin permiso.
 {a500}That castle is pretty like a crystal\nisn't it? They say the building was\nused by a now extinct species.\nI learned it in school!	{a500}Ese castillo parece de cristal, \n¿verdad? Dicen que el edificio lo\nusaba una especie ya extinguida.\n¡Lo aprendí en la escuela!
 {b000}The {a705}Crystal Palace{a700} wasn't\nbuilt by Humans.	{b000}El {a708}Palacio de Cristal{a700} no fue\nconstruido por los humanos.
@@ -8945,7 +8889,6 @@ C ! Casualty\nEx, Excuse me.	 H & Hombre\nDisculpe.
 {a500}This is our real starting point.	{a500}Éste es nuestro punto de partida.
 {b000}Let's work hard together!	{b000}¡Trabajemos duro juntos!
 {a500}Yes.\nI am okay as long as you are\nwith me.	{a500}Sí. Yo estoy\nbien mientras tú estés conmigo.
-{b000}Just having you with me is\nfine with me.	{b000}Me basta con tenerte a mi lado.
 {a500}Ah. Ahh....\nThe man with platinum\nhair did in....	{a500}Ah. Ahh....\nEl hombre del pelo plateado hizo....
 {b000}I wish I could help Queen Theresa.	{b000}Quisiera ayudar a la Reina Theresa.
 {a500}Both my mom and my baby brother\nwere okay.\nI'm glad.	{a500}Mi madre y mi hermano pequeño \nestaban bien. Me alegro.
@@ -8968,7 +8911,6 @@ C ! Casualty\nEx, Excuse me.	 H & Hombre\nDisculpe.
 {a500}We went through so many things in\nthis short period of time. It\nfeels like it was many years ago\nwhen I saw the Divine Dragon flying\nover us for the first time.	{a500}Hemos pasado por muchas cosas en\npoco tiempo. Parece que han pasado\naños desde que vi al Dragón Divino\nvolando por encima la primera vez.
 {b000}We went through so many things in\nthis short period of time.	{b000}Hemos pasado por muchas cosas en un \nperiodo muy breve.
 {a500}How shall we rebuild this?	{a500}¿Cómo vamos a reconstruir esto?
-{b000}I wonder if I should build a\nhouse out of ice.	{b000}¿Debo construir una casa de hielo?
 {a500}It's exciting to just think about\nthe new interior for the house.	{a500}Me emociona pensar en el\nnuevo interior de la casa.
 {b000}I wonder how it will look if we\nbuild the house with crystals from\nthe castle.	{b000}Me pregunto qué tal quedará si \nconstruimos la casa con los\ncristales del castillo.
 {a500}At last, this city is starting to\nsettle down. There are still\nmountains of pebbles though.	{a500}Por fin la ciudad se asienta. Pero\naún quedan montañas de escombros.
@@ -8993,7 +8935,6 @@ D . We have to think about the future.	C " Hay que pensar en el futuro.
 {b000}There is no mistake!\nIt was the man with platinum hair\nthat abducted Queen Theresa!!	{b000}¡No hay duda! ¡El hombre del\npelo plateado ha secuestrado a la\nReina Theresa!
 {a500}V, vanished!! The man with platinum\nhair vanished with Queen Theresa in\nfront of my eyes!	{a500}¡Ha desaparecido! ¡El hombre del\npelo plateado ha desaparecido con la\nReina Theresa delante de mis ojos!
 {b000}Where did the man with platinum hair\nand Queen Theresa go!?	{b000}¿Dónde se han metido el hombre del\npelo plateado y la Reina Theresa?
-{b000}I cannot believe this could\nhappen!	{b000}¡Es increíble que esto haya pasado!
 {b000}Oh lord, It is incredible!	{b000}¡Ah, Señor, es increíble!
 {b000}The bandit who abducted Queen\nTheresa vanished in front of our\neyes! What on earth happened!?	{b000}¡El bandido que ha secuestrado a la\nReina Theresa se ha esfumado delante\nde mis ojos! ¿Qué diablos ha pasado?
 {b000}Where did Queen Theresa and the man\nwith platinum hair vanish to!?	{b000}¿Dónde se han ido la Reina Theresa\ny el hombre del pelo plateado?
@@ -9123,7 +9064,6 @@ C " Librarian Ute\nAre you done with your research?	 J + Bibliotecario Ute\n¿Ha
 {a500}I am doing some important research\nnow! Do you mind being quiet!	{a500}¡Estoy con una investigación muy\nimportante! ¿Os importa callaros?
 {b000}Oh gosh! It's noisy!\nJust leave me alone!	{b000}¡Dios! ¡Qué ruido!\n¡Dejadme en paz!
 {a500}There seems to be something going\non outside. I wonder if something\nhappened?	{a500}Me parece que ocurre algo \nfuera. ¿Habrá pasado algo?
-{b000}I wonder if something happened\noutside?	{b000}¿Habrá pasado algo fuera?
 {a500}I, I came out because I heard\nnoise from outside.\nA, a dragon was in the sky.	{a500}He salido porque he oído \nun ruido fuera.\nHabía un dragón en el cielo.
 {b000}A, a dragon was in the sky.\nI, I was scared.	{b000}Había un dragón en el cielo.\nTuve miedo.
 {a500}"Divine Moon Object and Countries\nAfter the Dragon Campaign,\nHumans controlled the Continent\nof Endiness, and divided the\ncontinent into four, and established\nthree new countries.\nTo the east, Serdio.\nTo the south, Tiberoa.\nTo the north, Mille Seseau.\nAnd to the west of the continent,\nthe untouched land,\nthe Death Frontier.\nEach country shared three divine\nobjects inherited from the\nWinglies as proof of their\nalliance. The Divine Moon Objects\nare said to conceal magical power,\nhowever, their usage is unknown."	{a500}"Objetos de la Luna Divina y países.\nTras la Campaña del Dragón, los\nhumanos controlaron el Continente\nSin Fin y lo dividieron en cuatro, \nfundando tres nuevos países.\nAl este, Serdio.\nAl sur, Tiberoa.\nAl norte, Mille Seseau.\nY al oeste del continente, \nla tierra virgen, \nla Frontera de la Muerte.\nCada país compartía tres objetos \ndivinos heredados de los Alados\ncomo prueba de su alianza. Los\nObjetos de la Luna Divina ocultan un\npoder mágico de uso desconocido."
@@ -9163,7 +9103,6 @@ A _ Librarian Ute\nIt seems you are ready.\nLet me tell you the legend of the\nB
 {b000}The legend that the King of Dragons\nrests in the {a705}Mountain of Dragon Tomb\n{a700}was true.	{b000}La leyenda de que el Rey de los\nDragones yace en la {a708}Montaña de la\nTumba del Dragón{a700} es verdad.
 {b000}"Relics from\n{a705}Neet the Tragic Village{a700}".	{b000}"Reliquias de\n{a708}Neet, el pueblo trágico{a700}".
 {b000}"Stone plate of people with wings"\nIt must be about the Winglies.	{b000}"Piedra de personas con alas."\nDebe tratar sobre los Alados.
-{b000}It seems like a painting of the\nDivine Tree.	{b000}Parece un dibujo del Árbol Divino.
 {b000}"Depiction of Dragoons"\nThese are Dragoons during the\nDragon Campaign.	{b000}"Dibujo de Dragoons"\nÉstos son Dragoons durante la\nCampaña del Dragón.
 {b000}It is a "model of the Divine Dragon"\nbased on what people imagined.	{b000}Es una maqueta del Dragón Divino\nbasada en la visión de la gente.
 {b000}"Beginning and Ending of the Dragon\nCampaign" It is a wall painting with\nthe theme of the Dragon Campaign.	{b000}"Inicio y final de la Campaña del\nDragón". Es un mural con el tema de \nla Campaña del Dragón.
@@ -9221,7 +9160,6 @@ B · Albert\nOh, Dart. You are pathetic.\nKnowledge reveals itself only\nto thos
 {b000}Listen to the creed first, then if\nyou like it, begin your faith.	{b000}Primero escucha el credo y luego,\nsi quieres, inicia tu fe.
 {a500}Every time I listen to Bishop\nDille's preaching, I'm moved.\nIt's as if it purifies my heart.	{a500}Siempre que escucho al Obispo\nDille predicar, me conmuevo.\nEs como si purificase mi corazón.
 {b000}Bishop Dille's preaching eases\nmy heart every time.	{b000}Los sermones del Obispo Dille\nsiempre alivian mi corazón.
-{a500}We worship every single day in\nthis country.	{a500}En este país adoramos cada día.
 {b000}For the people of this country,\nworshipping everyday is a must.	{b000}Para los habitantes de este país,\nla adoración diaria es obligatoria.
 {a500}Sacred Tree, Divine Tree.\nWatch over us today.	{a500}Árbol Sagrado, Árbol Divino,\ncuidad de nosotros hoy.
 {b000}Divine Tree....	{b000}Árbol Divino...
@@ -9285,7 +9223,6 @@ B · Albert\nOh, Dart. You are pathetic.\nKnowledge reveals itself only\nto thos
 {b000}Please trust me to guard here!	{b000}¡Confiad en mí para vigilar esto!
 {a500}I am preparing so that I can take\ncare of casualties.	{a500}Me estoy preparando para ocuparme\nde las bajas.
 {b000}This is not open as a hotel now.\nVisit us at a later time.	{b000}Esto ya no es un hotel.\nVolved luego.
-{a500}I wonder if the Dragon will come\nagain.	{a500}¿Volverá el Dragón Divino?
 {b000}If the Dragon comes again,\nwe will be goners for sure!	{b000}¡Si vuelve el Dragón, \nno la contamos!
 {a500}That Dragon is going to destroy all\nthe cities that belong to Humans!	{a500}Ese Dragón va a destruir todas las\nciudades de los humanos.
 {b000}By the time we get back, it will be\ntoo late for the cities in Serdio.	{b000}Para cuando volvamos, será muy \ntarde para la crisis de Serdio.
@@ -9308,10 +9245,8 @@ B · Albert\nOh, Dart. You are pathetic.\nKnowledge reveals itself only\nto thos
 {a500}We had been helping to take care\nof Miss Shana! And on that day, at\nthat time, we were helping!	{a500}¡Estábamos cuidando de Shana!\n¡En ese mismo instante la estábamos\nayudando!
 {b000}I tried to take Miss Shana back!\nI don't know why, but my body just\nfroze in front of the mysterious\nperson!	{b000}¡Intenté recuperar a Shana!\nNo sé por qué, pero ¡me quedé \nparalizado delante de esa persona\nmisteriosa!
 {a500}I am praying for the safety of Miss\nShana every single day!	{a500}¡Rezo todos los días por el bien de\nShana!
-{b000}I believe that Miss Shana is\nsafe!	{b000}¡Creo que Shana está a salvo!
 {a500}What is going on about Shana!?\nDid you find her!?	{a500}¿Qué está pasando con Shana?\n¿La habéis encontrado?
 {b000}You better hurry before it becomes\ntoo late! Now go on!	{b000}¡Daos prisa antes de que sea \ndemasiado tarde! ¡Vamos!
-{a500}I wonder if Miss Shana is really\nokay.	{a500}¿Estará bien Shana?
 {b000}I am very worried because that\nmysterious man could do mysterious\nthings to her.	{b000}Estoy my preocupado, porque \nese hombre misterioso podría hacerle\ncosas misteriosas.
 {a500}Girls!!\nDon't say such silly things in front\nof her boyfriend!!	{a500}¡Chicas!\n¡No digáis esas tonterías \ndelante de su novio!
 {b000}Don't worry.\nMiss Shana must be safe!\nShe must be waiting for you!	{b000}Tranquilo.\n¡Shana debe estar a salvo!\n¡Debe estar esperándote!
@@ -9398,7 +9333,6 @@ A ? Dart\nThat's true.	D % Dart\nEso es verdad.
 {a500}So that is the Dragon!\nThe species from the legend!	{a500}¡Conque ése es el Dragón!\n¡La especie de la leyenda!
 {b000}How dreadful\nand ill-willed a creature!	{b000}¡Qué criatura tan\nhorrible y malvada!
 {a500}We can manage fighting against\nHumans. We can deal with animals in\nthe forest too.	{a500}Podemos luchar contra los humanos.\nTambién podemos enfrentarnos a los \nanimales del bosque.
-{b000}But,\nthat Dragon is....	{b000}Pero ese Dragón es....
 {a500}If the Dragon comes again, the city\nwill be in pandemonium. Then the\nKnighthood will be deployed to\nmaintain order. Then, who will go to\nvanquish the Dragon?	{a500}Si el Dragón vuelve, la ciudad\nserá un caos. Sacaremos a la \ncaballería para mantener el orden\n¿y quién irá a derrotar al Dragón?
 {b000}What should we do?\nThere are not enough people\nto vanquish the Dragon.	{b000}¿Qué hacemos?\nNo tenemos gente suficiente\npara vencer al Dragón.
 {a500}There is only one entrance to this\ncastle.\nIn other words, this is it.	{a500}Sólo hay una entrada al castillo.\nEn otras palabras, no hay más.
@@ -9775,7 +9709,6 @@ A · Dart\nYes, Your Majesty.\nPlease trust us.	 B # Dart\nSí, majestad.\nPor f
 {a500}You don't need to worry about Wink.\nJust keep looking forward and\nproceed.	{a500}No os preocupéis por Wink.\nSeguid mirando al frente y \navanzad.
 {b000}Wink is getting better.\nDo not worry and continue your\njourney.	{b000}Wink está mejorando.\nNo os preocupéis y continuad \nvuestro viaje.
 {a500}I feel you are now\ndriven by an enormously great\npower.	{a500}Noto que ahora os impulsa\nun poder tremendo.
-{b000}There is no longer anything\nI can tell you.	{b000}Ya no puedo deciros nada más.
 {a500}Sister Miranda,\ncome back sometime.	{a500}Hermana Miranda,\nvuelve algún día.
 {b000}Without Sister Miranda,\nit is quiet and ... lonely.	{b000}Sin la Hermana Miranda,\nesto está callado y... solitario.
  6 . dummy_C375_3_80	 H " dummy C153 1 6!
@@ -10163,7 +10096,6 @@ B ? Guaraha\nAs the Ancestor told us,\nthe Divine Dragon has come\nback to life,
 {a500}I agree about opening the forest,\nbut it is too early now.\nWe have to be more cautious.	{a500}Estoy de acuerdo en abrir el \nbosque, pero es demasiado pronto.\nHay que tener más cautela.
 {b000}It is too early now.	{b000}Es demasiado pronto.
 {a500}The forest should be opened right\naway! We have no future in a closed\nworld!	{a500}¡Hay que abrir el bosque enseguida!\n¡No hay futuro en un mundo cerrado!
-{b000}The forest should be opened right\naway!	{b000}¡Hay que abrir el bosque enseguida!
 {a500}The room above removes the pain from\nthe body. Maybe you removed our ill\nfeelings.	{a500}El cuarto de arriba calma el dolor\ndel cuerpo. Quizá vosotros hayáis\ncalmado nuestros malos sentimientos.
 {b000}It's not like me to be this\nsentimental. Anyway. To treat an\ninjury, use the room upstairs.	{b000}Yo no suelo ser tan sentimental.\nEn fin... Para tratar una herida,\nusar el cuarto de arriba.
 {a500}Now, the forest is divided into two.\nWhether we should open the forest\nand enter the outer world, or\nshould we keep our commandment?	{a500}El bosque está dividido en dos.\nEntre si debemos abrir el bosque y\nsalir al mundo exterior o si debemos\nmantener nuestro mandamiento.
@@ -11517,7 +11449,6 @@ A ? Charle\nOnly Dragoons can stop him.	 B % Charle\nSólo los Dragoons pueden d
 2 · Dart\nRight.	 7 # Dart\nSí.
 {a500}Go see Charle first.\nUntil you do, I will close the way\nto going forward.	{a500}Id a ver a Charle primero.\nHasta que no vayáis, os cerraré\nel paso para seguir.
 {b000}Go see Charle first.\nListen to the truth that she will\ntell you.	{b000}Id a ver a Charle primero.\nEscuchad la verdad que os contará.
-{a500}We will always be looking after\nyou guys.	{a500}Siempre cuidaremos de vosotros.
 {b000}The future of the world is\nall on you.\nGood luck.	{b000}El futuro del mundo está\nen vuestras manos.\nBuena suerte.
  Caron\nWelcome to {a705}Ulara{a700}, the\nSpring Breath Town. I am the guard\nof the teleporting device, Caron.\nI'm a good friend of Rose's.	 Caron\nBienvenidos a {a708}Ulara{a700}, la Ciudad\ndel Aliento de Primavera. Soy el\nguardián del teletransportador,\nCaron. Soy un buen amigo de Rose.
 Meru\nHey, Dart!\nI was telling Caron about my\nforest! It's totally fun!	Meru\n¡Eh, Dart!\n¡Le estaba contando a Caron cosas\nde mi bosque! ¡Es super divertido!
@@ -13178,7 +13109,6 @@ C : Dart\nIt's my weak point.	 G $ Dart\nEs mi punto débil.
 {b000}It's just a pipe.	{b000}Es sólo una tubería.
 {b000}It looks like a good pipe to\nsmash.\nUh-oh, I have to restrain myself.	{b000}Parece una buena tubería \npara golpear. Oh'oh, tengo que\ncontenerme.
 {b000}Pipe.	{b000}Tubería.
-{b000}I wonder what this pipe is\ntransporting?	{b000}¿Qué transportará esta tubería?
 {b000}If this pipe is broken, I wonder\nif this ship will stop?\nWhat a thrill!	{b000}Si se rompe esta tubería, \n¿se parará el barco? ¡Qué emoción!
 {b000}Oops!\nSorry, Mr. Haschel!	{b000}¡Uy!\n¡Lo siento, Haschel!
 {b000}Oops!\nI'm so sorry Mr. Kongol!	{b000}¡Uy!\n¡Cuánto lo siento, Kongol!

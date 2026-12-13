@@ -64,14 +64,14 @@ public class LodString {
       ensureDialoguesLoaded();
       final String exactKey = encodeLookupKey(chars);
       final int[] exactMatch = dialoguesEsExact.get(exactKey);
-      if(exactMatch != null) {
+      if(exactMatch != null && (!hasNewline(chars) || hasNewline(exactMatch))) {
         return new LodString(exactMatch);
       }
 
       final String normKey = normalizeKey(exactKey);
       if(!normKey.isEmpty()) {
         final int[] normMatch = dialoguesEsNorm.get(normKey);
-        if(normMatch != null) {
+        if(normMatch != null && (!hasNewline(chars) || hasNewline(normMatch))) {
           final int prefixLen = getLeadingControlPrefixLength(chars);
           if(prefixLen == 0) {
             return new LodString(normMatch);
@@ -95,6 +95,15 @@ public class LodString {
     }
 
     return new LodString(chars);
+  }
+
+  private static boolean hasNewline(final int[] arr) {
+    for(final int code : arr) {
+      if(code == 0xa1ff) {
+        return true;
+      }
+    }
+    return false;
   }
 
   private static boolean isControlCode(final int code) {
