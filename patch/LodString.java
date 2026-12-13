@@ -83,6 +83,29 @@ public class LodString {
         }
       }
 
+      // Fallback: if string is "<Speaker>\n<body>", try translating <body> while keeping "<Speaker>\n"
+      int nlIdx = -1;
+      for(int i = 0; i < Math.min(chars.length - 1, 32); i++) {
+        if(chars[i] == 0xa1ff) {
+          nlIdx = i;
+          break;
+        }
+      }
+      if(nlIdx > 0 && nlIdx + 1 < chars.length) {
+        final int[] body = new int[chars.length - nlIdx - 1];
+        System.arraycopy(chars, nlIdx + 1, body, 0, body.length);
+        final String bodyNorm = normalizeKey(encodeLookupKey(body));
+        if(!bodyNorm.isEmpty()) {
+          final int[] bodyMatch = dialoguesEsNorm.get(bodyNorm);
+          if(bodyMatch != null) {
+            final int[] combined = new int[nlIdx + 1 + bodyMatch.length];
+            System.arraycopy(chars, 0, combined, 0, nlIdx + 1);
+            System.arraycopy(bodyMatch, 0, combined, nlIdx + 1, bodyMatch.length);
+            return new LodString(combined);
+          }
+        }
+      }
+
       if(missLogCount.getAndIncrement() < 200) {
         final StringBuilder hexSb = new StringBuilder();
         for(int i = 0; i < Math.min(40, chars.length); i++) {
