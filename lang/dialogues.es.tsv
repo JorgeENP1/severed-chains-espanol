@@ -406,7 +406,7 @@ Merchant\n{a500}Call me again\nif you want something, okay?	Mercader\n{a500}Llá
 {b000}Acquired Felt Hat	{b000}Coger Gorro de Fieltro
 {a500}God, it's locked.	{a500}Dios, está cerrado.
 {b000}Acquired Angel's Prayer	{b000}Coger Plegaria de los Ángeles
-{b000}Acquired 50G	{b000}Coger 3!G
+{b000}Acquired 50G	{b000}Coger 50G
 {b000}Acquired Leather Jacket	{b000}Coger Chaqueta de Cuero
 Fruegel\n{a500}Say that again!?	Fruegel\n{a500}Repite eso.
 Hellena Warden\n{a500}Well, well,\nthe Knight from Basil broke\nout of the jail!!\nI am sorry!!	Vigilante de Hellena\n{a500}¡Pues... pues...\nel Caballero de Basil ha  \nescapado! \n¡Lo siento!
@@ -555,7 +555,7 @@ Hellena Warden B\nIt cannot be!	Vigilante de Hellena  B\n¡No puede ser!
 {a500}Hellena Warden A\nNo!!\nNo, we won't let them\ngo further!!	{a500}Vigilante de Hellena A\n¡No!\n¡No, no dejaremos  \nque sigan!
 {b000}Acquired Broad Sword	{b000}Coger Espada Ancha
 {b000}Acquired Spear	{b000}Coger Lanza
-{b000}Acquired 20G	{b000}Coger 0!G
+{b000}Acquired 20G	{b000}Coger 20G
 {a500}Fruegel\nHee hee hee hee!\nIt will be dawn soon!	{a500}Fruegel\n¡Je, je, je, je!\n¡Pronto amanecerá!
 {a500}Fruegel\nI am such a nice guy aren't I?\nLetting you see the sun before\nyou die!	{a500}Fruegel\nQué bueno soy, ¿verdad?\n¡Dejo que veas el sol antes \nde morir!
 {a500}Fruegel\nSay something!!	{a500}Fruegel\n¡Di algo!
@@ -601,7 +601,7 @@ Lavitz\nIt's better to go across\ntowards {a705}Seles{a700} after the\nsituation
 . , dummy_BikkuriHatena_mes	$ ! dummy BikkuriHatena mes
 2 , dummy_Hatena_Mark_mes	9 ! dummy Hatena Mark mes
 , q 2 5 Lavitz, can you keep going?	! s 7 ? Lavitz, ¿puedes seguir?
-{b000}Acquired 100G	{b000}Coger -!!G
+{b000}Acquired 100G	{b000}Coger 100G
 {b200}Dart, our story's main character,\nsets out to avenge the death of his\nparents, who had died at the hands\nof the "Black Monster".\n\nBut with no further clues despite\nsearching throughout the world for\nfive years,he returns home to Seles.\n\n\n\nTragically, only more death and\ndestruction await him in the\nvillage of Seles, the target of a\nsurprise attack by the Sandora\nEmpire.\n\nBefore the shocking sight of his\nvillage in ruins can wear off, Dart\nlearns of even more disturbing news.\n\nHis longtime childhood friend,Shana,\nhas been kidnapped and taken to the\ninfamous Hellena Prison.\n\n\n\n\nIn an attempt to rescue Shana, Dart\nsingle-handedly sneaks into Hellena\nwhere he meets Lavitz, head of the\nknighthood of the Dutchy of Basil.\n\nDart and Lavitz soon recognize they\nare stronger as two, and fight\ntogether to escort Shana to safety.	{b200}Dart, el protagonista de nuestra \nhistoria, busca vengar la muerte de\nsus padres, que murieron a manos\ndel "Monstruo Negro".\n\nPero, sin ninguna pista tras haber\nrecorrido el mundo durante cinco\naños, regresa a su hogar en Seles.\n\n\n\nTrágicamente, más muerte y\ndestrucción le aguardan en \nla aldea de Seles, blanco de un\nataque sorpresa del Imperio\nSandora.\n\nAntes de poder olvidar la horrible\nvisión de su aldea en ruinas, Dart\nrecibe noticias peores aún.\n\nSu gran amiga de la infancia, Shana,\nha sido secuestrada y llevada a la\ninfame Prisión Hellena.\n\n\n\n\nEn un intento de rescatar a Shana,\nDart se cuela a solas en Hellena,\ndonde conoce a Lavitz, jefe de la \ncaballería del Ducado de Basil.\n\nDart y Lavitz pronto ven que tienen\nmás fuerza unidos y luchan\njuntos para salvar a Shana.
 {b004}Dart, Shana and Lavitz\nhave succeeded in\nescaping from Hellena Prison....	{b004}Dart, Shana y Lavitz\nhan logrado escapar       \nde la Prisión Hellena....
 Hellena Warden A\nThere they are!!	Vigilante de Hellena A\n¡¡Ahí están!!
@@ -839,7 +839,7 @@ B · dummy_C066_0_70	 I # dummy C!44 0 70
 {b000}Sir Lavitz, does\nAuntie know you're here?	{b000}Sir Lavitz, ¿sabe la \ntía que estás aquí?
 {a500}Basil and Sandora, which were\noriginally one country, Serdio,\nhave been at war for twenty years.	{a500}Basil y Sandora, que eran \nantes un solo país, Serdio,\nllevan 0! años en guerra.
 {b000}I hope the war ends\nby my child's marriage.	{b000}Espero que la guerra acabe\nantes de que nazca mi hijo.
- 2 . dummy_C066_0_A0	B " dummy C!44 0 A!
+ 2 . dummy_C066_0_A0	B " dummy C!44 2 A!
 % , dummy_C066_0_A1	1 0 dummy C!44 0 A-
 % , dummy_C066_0_B0	1 0 dummy C!44 0 B!
 % , dummy_C066_0_B1	1 0 dummy C!44 0 B-
@@ -853,7 +853,7 @@ B · dummy_C066_0_70	 I # dummy C!44 0 70
 {b000}The knights are strong.\nThey will protect us!	{b000}Los caballeros son fuertes.\n¡Nos protegerán!
 {a500}There is a disturbance\ngoing on at the castle.\nI have a bad feeling about it.	{a500}En el castillo hay \ndisturbios.\nEso me da mala espina...
 {b000}I have this bad feeling.	{b000}Tengo un mal presentimiento...
-3 , dummy_C066_1_A0	E 0 dummy C!44 1 A!
+3 , dummy_C066_1_A0	E 0 dummy C!44 3 A!
 % , dummy_C066_1_A1	1 ! dummy C!44 1 A-
 % , dummy_C066_1_B0	1 0 dummy C!44 1 B!
 % , dummy_C066_1_B1	1 ! dummy C!44 1 B-
@@ -869,7 +869,7 @@ B · dummy_C066_0_70	 I # dummy C!44 0 70
 {b000}I can do anything if its for my\nchild. Parents are strong.	{b000}Haré lo que sea por mi hijo.\nLos padres son fuertes.
 A . dummy_C066_2_A0	C " dummy C!44 2 A!
 % , dummy_C066_2_A1	1 ! dummy C!44 2 A-
-% , dummy_C066_2_B0	1 0 dummy C!44 2 B!
+% , dummy_C066_2_B0	1 2 dummy C!44 2 B!
 % , dummy_C066_2_B1	1 ! dummy C!44 2 B-
 {a500}Did you hear that!?\nThere really was a dragon!\nAnd I heard that somebody beat it!	{a500}¿Habéis oído?\n¡Sí que había un Dragón!\n¡Y dicen que alguien lo ha vencido!
 {b000}Just hearing that a Dragon\ndid exist is amazing enough, and\nI am wondering what kind of\nperson beat it!	{b000}Aunque sólo saber que sí\nexistía un Dragón es asombroso.\nMe pregunto qué clase de \npersona lo habrá derrotado.
@@ -1141,7 +1141,7 @@ B · dummy_C071_4_20	 H # dummy C!5- 4 20
 % , dummy_C071_4_61	1 ! dummy C!5- 4 61
 {a500}I almost gave up once, but\nI am glad Basil finally won.	{a500}Casi me había rendido, pero me\nalegra que haya ganado Basil.
 {b000}I can live without drinking.\nAh, life is good.	{b000}Puedo vivir sin beber.\n¡Ah!, la vida es buena.
-7 . dummy_C071_5_20	9 " dummy C!5- 5 20
+7 . dummy_C071_5_20	9 " dummy C!5- 7 20
 % , dummy_C071_5_21	1 ! dummy C!5- 5 21
 {a500}I had already given up\nso I felt a great joy when\nBasil won!	{a500}¡Ya me había rendido, así\nque me alegré mucho cuando \nBasil ganó!
 {b000}Moderate drinking is the best!	{b000}¡Beber con moderación es lo mejor!
@@ -1860,7 +1860,7 @@ Minister Noish\nYes,\nand surprisingly, it shows up in\nhistory beginning 11,000
 {b000}It is thanks to you that we now\nhave the Kingdom of Basil!!	{b000}¡Gracias a vosotros ahora\ntenemos el Reino de Basil!
 {a500}Dragoni Plant ... hmm.\nSorry, but I've never seen it.	{a500}Planta Dragoni... Hmm....\nLo siento, pero nunca la he visto.
 {b000}In {a705}Lohan{a700} you might be able\nto find rare stuff like the\nDragoni Plant.	{b000}En {a708}Lohan{a700} puede que \nencontréis cosas raras como la \nPlanta Dragoni.
- 6 · dummy_C093_4_60	 F # dummy C!71 4 60
+ 6 · dummy_C093_4_60	 F # dummy C!71 6 60
 % , dummy_C093_4_61	1 ! dummy C!71 4 61
 % , dummy_C093_4_70	1 ! dummy C!71 4 70
 % , dummy_C093_4_71	1 ! dummy C!71 4 71
@@ -2425,17 +2425,17 @@ Lavitz\nThe man who used to be\nmy father's best man!!	Lavitz\n¡Antes era el pa
 {a500}Dart\nI want a bottle to put water in.\nDo you have one?	{a500}Dart\nQuiero una botella para meter agua.\n¿Tienes una?
 {a500}Street Vendor\nSure sure!\nThis one's durable\nand the best quality you can get!	{a500}Vendedor ambulante\n¡Claro, claro!\n¡Ésta es muy resistente y\nde la mejor calidad que hay!
 {a500}Dart\nHow much?	{a500}Dart\n¿Cuánto?
-{a500}Street Vendor\n*Grin* ... Surprise!\nIt's a super bargain!\nHow about 100000000G!	{a500}Vendedor ambulante\n*Sonrisa* ... ¡Sorpresa!\n¡Es un super chollo!\n¿Qué tal {a708}-!!!!!!!!G{a700} ?
+{a500}Street Vendor\n*Grin* ... Surprise!\nIt's a super bargain!\nHow about 100000000G!	{a500}Vendedor ambulante\n*Sonrisa* ... ¡Sorpresa!\n¡Es un super chollo!\n¿Qué tal {a708}100000000G{a700} ?
 {a500}Lavitz\nLet's look somewhere else.	{a500}Lavitz\nVamos a otra parte.
 {a500}Street Vendor\nHey!	{a500}Vendedor ambulante\n¡Eh!
 {a500}Street Vendor\nHey, wait a minute!\nI was just kidding!\nDon't take me so seriously.	{a500}Vendedor ambulante\n¡Eh, un momento!\n¡Era una broma!\nNo me toméis tan en serio.
 {a500}Dart\nHow much is the real price then?	{a500}Dart\n¿Cuánto es el precio real?
-{a500}Street Vendor\nYeah!\nIt's about 3000G!\nWhy don't ya buy it?	{a500}Vendedor ambulante\n¡Sí!\n¡Son unos {a708}1!!!G{a700}!\n¿Por qué no lo compráis?
+{a500}Street Vendor\nYeah!\nIt's about 3000G!\nWhy don't ya buy it?	{a500}Vendedor ambulante\n¡Sí!\n¡Son unos {a708}3000G{a700}!\n¿Por qué no lo compráis?
 {b000}{a708}Dart\n{a700}I'll take it.\nIt's, too expensive!	{b000}Dart\nLo compro.\nEs muy caro.
-{a500}Street Vendor\nHm....\nWell, I'll give you a discount.\nHow about 2200G!\n2200G!	{a500}Vendedor ambulante\nHmm....\nBueno, os haré un descuento.\n¿Qué tal {a708}00!!G{a700} ?\n{a708}00!!G{a700}.
-{a500}Street Vendor\nI'll go down to 1000G!	{a500}Vendedor ambulante\n¡Bajo a {a708}-!!!G{a700}!
-{a500}Street Vendor\n500G!	{a500}Vendedor ambulante\n{a708}3!!G{a700}.
-{a500}Street Vendor\nDarn!\nI'm giving it away.\nHow about 100G!	{a500}Vendedor ambulante\n¡Rayos!\nSi es un regalo.\n¿Qué tal {a708}-!!G{a700} ?
+{a500}Street Vendor\nHm....\nWell, I'll give you a discount.\nHow about 2200G!\n2200G!	{a500}Vendedor ambulante\nHmm....\nBueno, os haré un descuento.\n¿Qué tal {a708}2200G{a700} ?\n{a708}2200G{a700}.
+{a500}Street Vendor\nI'll go down to 1000G!	{a500}Vendedor ambulante\n¡Bajo a {a708}1000G{a700}!
+{a500}Street Vendor\n500G!	{a500}Vendedor ambulante\n{a708}500G{a700}.
+{a500}Street Vendor\nDarn!\nI'm giving it away.\nHow about 100G!	{a500}Vendedor ambulante\n¡Rayos!\nSi es un regalo.\n¿Qué tal {a708}100G{a700} ?
 {a500}Street Vendor\nHee ... hee ... hee hee hee hee!	{a500}Vendedor ambulante\nJe ... je ... je je je je.
 {a500}Street Vendor\nI can't win!\nTake it! It's free!	{a500}Vendedor ambulante\n¡No puedo ganar!\n¡Lleváoslo! ¡Es gratis !
 {a500}Dart\nWell....\nIf you insist. I'll take it.\nThanks!	{a500}Dart\nBueno....\nsi insistes, me lo llevo.\nGracias.
@@ -2460,16 +2460,16 @@ Lavitz\nThe man who used to be\nmy father's best man!!	Lavitz\n¡Antes era el pa
 {a500}Street Vendor\nHey you, walking over there!	{a500}Vendedor ambulante\n¡Eh, tú! ¡El que va por ahí!
 {a500}Street Vendor\nHey,\ndidn't we talk the other day!\nCome on, I've got great stuff!\nWhy don't you take a look!?	{a500}Vendedor ambulante\nOye, ¿no hablamos el otro\ndía? Ven, tengo cosas muy\nbuenas. ¿Por qué no echas \nun vistazo?
 {a500}Street Vendor\nLook at this stone!!\nJust the right roundness and size!\nIt's very elegant!!	{a500}Vendedor ambulante\n¡Mira esta piedra!\n¡Es perfecta de redondez y tamaño!\n¡Es muy elegante!
-{a500}Street Vendor\nA great bargain!\nHow about 100G!?	{a500}Vendedor ambulante\n¡Es un chollo!\n¿Qué tal {a708}-!!G{a700}?
+{a500}Street Vendor\nA great bargain!\nHow about 100G!?	{a500}Vendedor ambulante\n¡Es un chollo!\n¿Qué tal {a708}100G{a700}?
 {a500}Dart\nI cannot believe it!!	{a500}Dart\n¡No me lo puedo creer!
 {a500}Street Vendor\nHey you!!\nDon't touch that!	{a500}Vendedor ambulante\n¡Eh, tú!\n¡No toques eso!
 {a500}Kongol\n!?	{a500}Kongol\n¿¡!?
 {a500}Rose\nIt's too much of a coincidence.	{a500}Rose\nEs demasiada coincidencia.
 {a500}Street Vendor\nStep up, step up!!\nThis is the much talked about\n"Shining Miracle Stone"!!	{a500}Vendedor ambulante\n¡Pasad, pasad!\n¡Ésa es la famosa Piedra\nBrillante Milagrosa!
 {a500}Street Vendor\nAny illness, or anxiety\ndisappears instantly when\nthe stone shines!!\nA miracle!! A mystery!!	{a500}Vendedor ambulante\n¡Toda enfermedad o ansiedad\ndesaparece al instante cuando\nbrilla la piedra!\n¡Un milagro! ¡Un misterio!
-{a500}Street Vendor\nI'm making a limited offer now\nfor 1000G!!\nHow about that!?	{a500}Vendedor ambulante\n¡Os hago una oferta única \nde {a708}-!!!G{a700}!\n¿Qué os parece?
+{a500}Street Vendor\nI'm making a limited offer now\nfor 1000G!!\nHow about that!?	{a500}Vendedor ambulante\n¡Os hago una oferta única \nde {a708}1000G{a700}!\n¿Qué os parece?
 {a500}Dart\nIt's business.\nThat's life.	{a500}Dart\nEs un negocio.\nAsí es la vida.
-{a500}Street Vendor\nHow do you like this,\nthe "Shining Miracle Stone"!!\nI'm making a limited offer now\nfor 1000G!!	{a500}Vendedor ambulante\n¿Qué os parece esto?\n¡Es la Piedra Brillante Milagrosa!\n¡Os hago una oferta única\nde {a708}-!!!G{a700}!
+{a500}Street Vendor\nHow do you like this,\nthe "Shining Miracle Stone"!!\nI'm making a limited offer now\nfor 1000G!!	{a500}Vendedor ambulante\n¿Qué os parece esto?\n¡Es la Piedra Brillante Milagrosa!\n¡Os hago una oferta única\nde {a708}1000G{a700}!
 {b000}{a708}Dart\n{a700}Okay, I'll take it.\nCan't you give me a discount?	{b000}Dart\nEstá bien, nos la llevamos.\n¿No puedes hacerme un descuento?
 {a500}Dart\nOkay, I'll take it.	{a500}Dart\nEstá bien, me la llevo.
 {a500}Street Vendor\nYeah! Thanks!\nNow you'll have good luck!!	{a500}Vendedor ambulante\n¡Bien! ¡Gracias!\n¡Os dará buena suerte!
@@ -2572,7 +2572,7 @@ Acquired\n{a705}Golden Dragon Dragoon Spirit{a700} 	Acquired\n{b000}Coger {a705}
 {b000}The war is over! We gotta go out\nand show our joy or its insulting\nto King Albert!!	{b000}¡La guerra ha terminado! \n¡Hay que salir a mostrar nuestra\nalegría o será un insulto para el\nRey Albert!!
 {a500}What a foolish son. He is\ngoing to go out and play again.	{a500}Qué hijo tan tonto.\nOtra vez se va a jugar.
 {b000}He wants to go to the arena\nwhether it is day or night. I\nwonder what is so fun about it?\nI guess I should go too.	{b000}Quiere ver los combates \nde día y de noche. ¿Qué tendrá \nde divertido? Supongo que yo \ntambién debería ir.
-{a500}Sanator\nYou would like to be treated?\nIt costs 20G.	{a500}Curandero\n¿Queréis recibir un tratamiento?\nCuesta {a708}0!G{a700}.
+{a500}Sanator\nYou would like to be treated?\nIt costs 20G.	{a500}Curandero\n¿Queréis recibir un tratamiento?\nCuesta {a708}20G{a700}.
 {b000}{a708}Dart\n{a700}Next time.\nPlease give me a treatment.	{b000}Dart\nLa próxima vez.\nPor favor, dame el tratamiento.
 {a500}Sanator\nIt seems you don't have\nenough money.	{a500}Curandero\nCreo que no tienes \ndinero.
 {a500}{a708}Owner of Item Shop\n{a700}Hi hon, wanna buy something{b000}?\nDon't buy\nBuy something	{a500}Dueño de tienda de objetos\nHola, guapo. ¿Quieres comprar algo{b000}?\nNo compras.\nCompras algo.
@@ -2611,7 +2611,7 @@ Acquired\n{a705}Golden Dragon Dragoon Spirit{a700} 	Acquired\n{b000}Coger {a705}
 {b000}Your sword looks pretty sharp.	{b000}Tu espada parece muy afilada.
 {a500}You are at the Merchant Guild.\nIt is an organization where the\nmerchants gather in {a705}Lohan{a700}.	{a500}Estáis en el Sindicato de\nMercaderes, una organización que\nagrupa a los mercaderes de {a708}Lohan{a700}.
 {b000}We, the Merchant Guild, are trying\neveryday to maintain order in\n{a705}Lohan{a700} under the guiding\nprinciples of neutrality and\nfairness.	{b000}Nosotros, el Sindicato de\nMercaderes, intentamos mantener el\norden en {a708}Lohan{a700} según el principio\nde la neutralidad y la justicia.
-{a500}{a708}Master of Hotel\n{a700}It's 20G per night{b000}.\nWalk away\nStay one night	{a500}Posadero\nSon {a708}0!G{a700} por noche{b000}.\nTe vas.\nTe quedas una noche.
+{a500}{a708}Master of Hotel\n{a700}It's 20G per night{b000}.\nWalk away\nStay one night	{a500}Posadero\nSon {a708}20G{a700} por noche{b000}.\nTe vas.\nTe quedas una noche.
 {a500}Master of Hotel\nOh, you don't have enough money.	{a500}Posadero\nAh, no tienes dinero.
 {a500}Recently, the war is getting more\nintense. And our business has\nsuddenly gone down. I have no energy\nto do business. But....	{a500}Últimamente la guerra se está \nintensificando. El negocio ha bajado\nde repente. No tengo fuerzas para \nhacer negocios, pero...
 {b000}Even during a bad economy, we\nshouldn't get discouraged! We have\nto carry on our business in order\nto live for tomorrow!	{b000}¡Incluso con una mala racha, no \nhay que desfallecer! ¡Tenemos que \nseguir con el negocio para\npoder vivir mañana!
@@ -2632,7 +2632,7 @@ Acquired\n{a705}Golden Dragon Dragoon Spirit{a700} 	Acquired\n{b000}Coger {a705}
 {b000}Customers from Basil will be\nrolling in here! Now, I have to pick\nup the business!	{b000}¡Van a venir montones de clientes\nde Basil! ¡Ahora se recuperará el \nnegocio!
 {a500}The long long war is over at\nlast! I'm so glad and my heart is\nbeatin' like a big drum!	{a500}¡Por fin ha terminado la guerra!\n¡Me alegra y mi corazón late como \nun tambor!
 {b000}The war is over and business's\ndoing great! I'm gonna sell a lot\nagain today!	{b000}¡La guerra ha terminado y el  \nnegocio va fenomenal! ¡Hoy volveré \na vender un montón!
-{b000}Acquired 200G	{b000}Coger 0!!G
+{b000}Acquired 200G	{b000}Coger 200G
 {a500}Don't run on the roof!!	{a500}¡No corráis por el tejado!
 {a500}Dabas\nWelcome...?\nHey!!	{a500}Dabas\nBienvenidos.\n¡Eh!
 {a500}Dart\nDabas!	{a500}Dart\n¡Dabas!
@@ -2750,7 +2750,7 @@ Acquired\n{a705}Golden Dragon Dragoon Spirit{a700} 	Acquired\n{b000}Coger {a705}
 {a500}Ticket Vender Girl\nHello!\nMay I help you!?	{a500}Vendedora de tickets\n¡Hola!\n¿Puedo ayudarte?
 {b000}{a708}Dart\n{a700}No thanks.\nBuy some tickets.\nExchange tickets for some items	{b000}Dart\nNo, gracias.\nComprar tickets.\nCambiar tickets por objetos.
 {a500}Ticket Vender Girl\nYou got it!	{a500}Vendedora de tickets\n¡Marchando!
-{b000}Don't buy\n 1 ticket     15G\n 5 tickets    60G\n10 tickets    100G	{b000}No comprar\n 1 ticket     {a708}-3G{a700} \n 5 tickets    {a708}4!G{a700} \n-! tickets    {a708}10!G{a700} 
+{b000}Don't buy\n 1 ticket     15G\n 5 tickets    60G\n10 tickets    100G	{b000}No comprar\n 1 ticket     {a708}15G{a700} \n 5 tickets    {a708}60G{a700} \n-! tickets    {a708}10!G{a700} 
 {a500}Ticket Vender Girl\nDrop by again!	{a500}Vendedora de tickets\n¡Vuelve otro día!
 {a500}Ticket Vender Girl\nOnly 99 tickets per person.\nIf you need more, come by again!	{a500}Vendedora de tickets\nSólo 99 tickets por persona.\nSi necesitas más, ¡vuelve luego!
 {a500}Ticket Vender Girl\nOh boy!\nYou don't have enough money!	{a500}Vendedora de tickets\n¡Anda!\n¡No tienes dinero!
@@ -3013,7 +3013,7 @@ Mercenary A\nI just registered!\nIt'll be easy money for me!	Mercenario A\n¡Aca
 Mercenary A\nWhat do ya mean "What"? It's the\nregistration to be a mercenary.\nYou said let's rake in some money\nby joining the Sandoras.	Mercenario A\n¿Cómo que de qué hablo? \nDe alistarme para ser \nmercenario. Dijiste que podíamos \nganar dinero uniéndonos a \nlos de Sandora.
 Reception\nWe only get that kind, recently.\nI'm telling you. Change your mind.\nYou're gonna get sent to the front\nline as soon as you sign up.	Encargado\nÚltimamente sólo viene gente así.\nDe verdad, cambiad de idea.\nOs enviarán al frente \nnada más alistaros.
 Reception\nDon't make such a face.\nIf you have money problems,\nI give ya this.\nTake it.	Encargado\nNo pongáis esa cara. \nSi tenéis problemas de dinero,\nos doy esto.\nCogedlo.
-{b001}Acquired 100G	{b001}Coger -!!G
+{b001}Acquired 100G	{b001}Coger 100G
 {a500}There is no guarantee of life for\nmercenaries, even a pennies worth.\nIf you don't wanna die, don't\nregister.	{a500}La vida de los mercenarios \nno vale nada. Si no quieres morir,\nno te alistes.
 {b000}Being a mercenary is not worth\nit. It's just being a pawn.	{b000}No merece la pena ser mercenario.\nEs como ser un peón.
 9 . dummy_C173_1_10	H " dummy C-51 1 10
@@ -3305,19 +3305,19 @@ A . dummy_C179_3_30	 D " dummy C-57 3 30
  B · ??\nWelcome to the ruins of the\nunderground fortress.\nYou guys look like new faces.\nYou want to join the New Serdio\nParty, don't you?	 D # ¿¿??\nBienvenido a las ruinas de la\nfortaleza subterránea.\nVosotros parecéis nuevos.\n¿Queréis uniros al Nuevo Partido\nde Serdio?
  A ! ??\nI want to let you in, but\nI need to ask three questions.\nI have to check you out.	G & ¿¿??\nQuiero admitiros, pero \ndebo haceros 1 preguntas.\nTengo que poneros a prueba.
  9 : ??\nFirst question.\nWhich country do you want to win,\nBasil or Sandora?	 B $ ¿¿??\nPrimera pregunta.\n¿Qué país queréis que gane?\n¿Basil o Sandora?
-{b000}1 Kingdom of Basil\n2 Imperial Sandora\n3 I cannot say which.	{b000}1 Reino de Basil.\n0 Imperio Sandora.\n1 No sabría decir cuál.
+{b000}1 Kingdom of Basil\n2 Imperial Sandora\n3 I cannot say which.	{b000}3 Reino de Basil.\n0 Imperio Sandora.\n1 No sabría decir cuál.
 Dart\nThat's the Kingdom of Basil.	Dart\nEl Reino de Basil.
 Dart\nImperial Sandora?	Dart\n¿El Imperio Sandora?
 Dart\nI cannot say which.\nThe important thing is to end the\nwar as soon as possible, not\nwinning or losing.	Dart\nNo sabría decir cuál.\nLo importante es que la guerra \nacabe lo antes posible, no \nganar o perder.
  C ? ??\nI think so too.\nAlways hate or spite remains after\nthe fight, regardless of whether\nyou win or not.	 F % ¿¿??\nYo opino lo mismo.\nSiempre hay que odiar o despreciar \nlos restos de la batalla, ganes \no pierdas.
  D ? ??\nThe second question.\nDuring the war, what should\npowerless kids like us do?	J % ¿¿??\nSegunda pregunta.\nDurante la guerra, ¿qué deben \nhacer los niños como nosotros?
-{b000}1 Do nothing\n2 Take up weapons\n3 Take care at home	{b000}1 No hacer nada.\n0 Tomar las armas.\n1 Quedarse en casa.
+{b000}1 Do nothing\n2 Take up weapons\n3 Take care at home	{b000}3 No hacer nada.\n0 Tomar las armas.\n1 Quedarse en casa.
 Dart\nI think they should do nothing.\nWe cannot let kids fight.	Dart\nYo creo que no deberían hacer nada.\nNo podemos dejar luchar a los niños.
 Dart\nAlthough as a last resort....\nIn extreme cases the kids should\nfight too.	Dart\nAunque como último recurso...\nEn casos extremos los niños también\ndeben luchar.
 Dart\nWe cannot send kids to battle.\nBut somebody has to take care so\nthat the people fighting have\nsomeplace to come back to.	Dart\nNo podemos enviar a los niños\na la batalla.Pero alguien debe\nquedarse para que los que luchan\ntengan un hogar al que regresar.
 B ? ??\nI agree.\nThere are some things\nwe too can do.	G % ¿¿??\nEstoy de acuerdo.\nHay cosas que  \npodemos hacer.
  0 : ??\nThe last question.\nWhy do people have to fight?	3 $ ¿¿??\nÚltima pregunta.\n¿Por qué tiene que luchar la gente?
-{b000}1 To obtain something\n2 To protect something\n3 To destroy something	{b000}1 Para obtener algo.\n0 Para proteger algo.\n1 Para destruir algo.
+{b000}1 To obtain something\n2 To protect something\n3 To destroy something	{b000}3 Para obtener algo.\n0 Para proteger algo.\n1 Para destruir algo.
 Dart\nWar is to win something....\nSo, it is to obtain something...?	Dart\nLa guerra es para ganar algo,\nasí que es para obtener algo.
 Dart\nIf "War" is to obtain or destroy\nsomething, I'll throw my sword\naway. I only fight to protect\nsomething.	Dart\nSi la guerra es para obtener o  \ndestruir algo, tiraré mi  \nespada. Yo sólo lucho para  \nproteger algo.
 Dart\n"War" ... hmm.\nMaybe people are fighting to\ndestroy something after all.	Dart\nLa guerra... Hmm.\nPuede que al final la gente  \nluche para destruir algo.
@@ -3849,7 +3849,7 @@ Master of Hotel\nYou don't have enough money.	Posadero\nNo tienes dinero suficie
 {a500}Uncanny Minintos\nTake a look at this!!	{a500}Misterioso Minintos\n¡Fíjate en esto!
 {a500}Uncanny Minintos\nBelieve it or not!!\nIt's a ticket with the backside\nfront and frontside back!!	{a500}Misterioso Minintos\n¡Lo creas o no, es un ticket\ncon el frente del revés y \nel revés de frente!
 {a500}Uncanny Minintos\nIt's rare stuff!!\nIt's unique!!\nTotally precious!!	{a500}Misterioso Minintos\n¡Es algo muy raro!\n¡Es único!\n¡Súper valioso!
-{a500}Uncanny Minintos\nHow about that?\nWhy don't you buy it for 50G?	{a500}Misterioso Minintos\n¿Qué te parece?\n¿Por qué no lo compras por {a708}3!G{a700}?
+{a500}Uncanny Minintos\nHow about that?\nWhy don't you buy it for 50G?	{a500}Misterioso Minintos\n¿Qué te parece?\n¿Por qué no lo compras por {a708}50G{a700}?
 {a500}Dart\nWhat is?	{a500}Dart\n¿Cuál es....
 {a500}Uncanny Minintos\nUh huh!?	{a500}Misterioso Minintos\n¿Eh?
 {a500}Dart\nthe difference from a regular\nticket?	{a500}Dart\nla diferencia con un \nticket normal?
@@ -6831,7 +6831,7 @@ Albert\nI am still ... debating.	Albert\nTodavía estoy ... pensando.
 {b000}Say, would you like\nto play again?	{b000}Oye, ¿quieres jugar\notra vez?
 {b000}Well, well, thank you for\nhelping with my work.	{b000}Bueno, bueno... Gracias por\nayudarme con mi trabajo.
 {b000}It's nothing, but this is\nsomething for you.	{b000}No es nada. Pero esto es \nalgo para ti.
-{b000}Acquired 1G	{b000}Coger -G.
+{b000}Acquired 1G	{b000}Coger 1G.
 {b000}\n\nVegetables: {a808} pieces (Shana)	{b000}\n\nVerduras8 {a808} unidades %Shana&
 {b000}\n\nVegetables: {a808} pieces (Meru)	{b000}\n\nVerduras8 {a808} unidades %Meru&
 {b000}\n\nVegetables: {a808} pieces (Rose)	{b000}\n\nVerduras8 {a808} unidades %Rose&
@@ -7448,7 +7448,7 @@ Dart\nA man of the sea, not bad.	Dart\nUn hombre de mar, no está mal.
 Shana\nWhat are you talking about!\nWe have to pursue Lloyd now!	Shana\n¿De qué estás hablando?\n¡Tenemos que perseguir a Lloyd!
 Dart\nYeah. We have something\nwe have to take care of.	Dart\nSí. Tenemos que ocuparnos \nde un asunto.
 Puler\nI understand, but it's a shame!\nHowever, I'm moved that you\nconsidered being a man of the sea!\nIt's small, but it's my farewell\ngift to you! Take this!	Puler\nLo comprendo, pero es una pena.\nSin embargo, me conmueve que \nte plantees ser un hombre de mar.\nEs poco, pero es mi regalo \nde despedida. ¡Toma esto!
-D ! Acquired 100G	H & Coger -!!G
+D ! Acquired 100G	H & Coger 100G
 Dart\nI can't.\nI still have something to\ntake care of.	Dart\nNo puedo.\nTengo que ocuparme de \nun asunto.
 Puler\nI understand. It's a shame, though.	Puler\nLo comprendo, pero es una pena.
 Puler\nDart, as soon as you are ready,\njust come aboard.	Puler\nDart, en cuanto estés listo, \nsube a bordo.
@@ -7603,7 +7603,7 @@ A ? That is because....	 A % Eso es porque....
 {a500}I never heard of the painter\nof this painting, but I have seen\nthis somewhere.	{a500}Nunca había oído hablar\nde este pintor, pero esto lo \nhe visto antes.
 {b000}I have never heard of this\npainter's name.	{b000}Nunca había oído el nombre\nde este pintor.
 {b000}All sorts of bottles are lined up.\nIt seems like medicines for\ntreatment.	{b000}Hay toda clase de botellas \nordenadas. Parecen medicinas\npara los tratamientos.
-{b000}{a708}Doctor at Clinic\n{a700}Pay 50G for treatment?\nWalk away.\nGet treated.	{b000}Médico de la clínica\n¿Pagáis {a708}3!G{a700} por el tratamiento?\nTe vas.\nRecibes el tratamiento.
+{b000}{a708}Doctor at Clinic\n{a700}Pay 50G for treatment?\nWalk away.\nGet treated.	{b000}Médico de la clínica\n¿Pagáis {a708}50G{a700} por el tratamiento?\nTe vas.\nRecibes el tratamiento.
 Doctor at Clinic\nYou have to buy your own\nhealth with your own money.	Médico de la Clínica\nLa salud hay que pagarla \ncon dinero.
 {a500}Treatment?\nWould you like to be treated?\nThen enter there.	{a500}¿Un tratamiento?\n¿Quieres recibir un tratamiento?\nPues entra aquí.
 {b000}Look, if you want to be treated,\nenter there.	{b000}Mira, si quieres recibir un\ntratamiento, entra aquí.
@@ -7622,7 +7622,7 @@ Doctor at Clinic\nYou have to buy your own\nhealth with your own money.	Médico 
  Owner of Hotel\nExcuse me!	 Posadero\n¡Disculpad!
 Owner of Hotel\nSorry, but all the rooms\nare full.	Posadero\nLo siento, pero todas las\nhabitaciones están ocupadas.
 Owner of Hotel\nIf you really want to stay here,\ncome back on another day.	Posadero\nSi de verdad queréis quedaros aquí,\nvolved otro día.
-{b000}{a708}Master of Hotel\n{a700}50G for a bath and dinner!\nWalk away\nStay one night	{b000}Posadero\nSon {a708}3!G{a700} por el baño y la cena.\nTe vas.\nTe quedas una noche.
+{b000}{a708}Master of Hotel\n{a700}50G for a bath and dinner!\nWalk away\nStay one night	{b000}Posadero\nSon {a708}50G{a700} por el baño y la cena.\nTe vas.\nTe quedas una noche.
 Master of Hotel\nOh boy.\nYou are leaving behind one night\nwith a hot spring and dinner\nbecause you don't have enough\nmoney....	Posadero\nAnda.\nOs vais a quedar sin una noche  \ncon un baño caliente y una cena\nporque no tenéis dinero\nsuficiente...
 {a500}We don't need any tourist\nattractions, but that old lady\ninsisted, so we said okay.	{a500}No necesitamos atracciones\nturísticas, pero la anciana ha \ninsistido y hemos dicho que sí.
 {b000}We are thankful that she became\nan attraction, but ... that old lady\ngoes a little bit too far.	{b000}Agradecemos que se haya \nconvertido en una atracción, pero...\nesa anciana se ha pasado un poco.
@@ -8356,7 +8356,7 @@ Dart\nI am not interested in....	Dart\nNo me interesa....
 Resident Knight Harris\nDid you hear the truth about\nthe incident from Fa?	Caballero Harris\n¿Sabes la verdad del \nincidente de Fa?
 Resident Knight Harris\nYou saved not only\nKamuy, but us too.	Caballero Harris\nNo sólo has salvado a \nKamuy, sino a nosotros también.
 Resident Knight Harris\nThis is an expression of thanks\nfrom all of us. Please take it.	Caballero Harris\nEsto es una muestra de gratitud de\ntodos nosotros. Por favor, acéptala.
-{b000}Acquired 500G.	{b000}Coger 3!!G.
+{b000}Acquired 500G.	{b000}Coger 500G.
 {a500}We are going to leave tomorrow.	{a500}Nos vamos mañana.
 {b000}If you are going through the\n{a705}Evergreen Forest{a700}, be careful.	{b000}Si vais a ir por el \n{a708}Bosque Verde{a700}, tened cuidado.
 {a500}It was a bad experience for Kamuy\nand Teo, but everything is settled\nnow.	{a500}Ha sido una mala experiencia para\nKamuy y Teo, pero ya ha pasado.
@@ -8392,7 +8392,7 @@ Man at the rent-a-boat\nIf you need anything,\njust drop by!\nWe have accommodat
 Man at the rent-a-boat\nOh, the fishy people.	Hombre del alquiler de barcos\nAh, los sospechosos.
 Man at the rent-a-boat\nHere. The license for using\nthe boat. It's the Mayor's order\nto let warriors use the boat\nfor free.	Hombre del alquiler de barcos\nTomad. La licencia para usar \nel barco. El Alcalde ha ordenado\ndejar que los guerreros usen el\nbarco gratis.
 Man at the rent-a-boat\nYou are actually the warriors who\ncame here to defeat the wolf\naren't you?	Hombre del alquiler de barcos\nSois los guerreros que han \nvenido a derrotar al lobo,\n¿verdad?
-{b000}{a708}Owner of Hotel\n{a700}25G per night!\nWalk away\nStay one night	{b000}Posadero\nSon {a708}03G{a700} por noche.\nTe vas.\nTe quedas una noche.
+{b000}{a708}Owner of Hotel\n{a700}25G per night!\nWalk away\nStay one night	{b000}Posadero\nSon {a708}25G{a700} por noche.\nTe vas.\nTe quedas una noche.
 Owner of Hotel\nOh?\nYou don't have enough money.\nSorry! Next time!	Posadero\n¿Ah?\nNo tenéis dinero.\n¡Lo siento! ¡La próxima vez!
 {a500}It was three years ago Teo brought\nback an injured wolf cub. That wolf\nis the Kamuy we are talking about.	{a500}Hace tres años, Teo nos trajo un\nlobezno herido. Ese lobo es el Kamuy\ndel que hablamos
 {b000}Now we cannot imagine it, but\nalthough Kamuy is a wolf, it was\nvery affectionate to people.	{b000}Ahora es inimaginable, pero \naunque Kamuy es un lobo, era \nmuy cariñoso con las personas.
@@ -8439,7 +8439,7 @@ Owner of Hotel\nOh?\nYou don't have enough money.\nSorry! Next time!	Posadero\n�
 {b000}These are rental rods.\nIf I had time, I could fish.	{b000}Son cañas de alquiler.\nSi tuviese tiempo, podría pescar.
 {b000}There is a lot of this kind of plant\nin {a705}Furni{a700}. It seems it has\nsomething to do with the warm sea.	{b000}Hay muchas plantas de éstas\nen {a708}Furni{a700}. Creo que tiene \nalgo que ver con el mar cálido.
 {b000}It's a freight box for storage in\nthe ship. They are using this as a\nsafe.	{b000}Es una bodega de carga en \nel barco. La usan como caja fuerte.
-{b000}{a708}Doctor at Clinic\n{a700}Treatment is 50G.\nLeave\nGet treated	{b000}Médico de la Clínica \nEl tratamiento son {a708}3!G{a700}.\nTe vas.\nRecibes tratamiento.
+{b000}{a708}Doctor at Clinic\n{a700}Treatment is 50G.\nLeave\nGet treated	{b000}Médico de la Clínica \nEl tratamiento son {a708}50G{a700}.\nTe vas.\nRecibes tratamiento.
 Doctor at Clinic\nI cannot treat you for either\nflu or poisoning when you don't\nhave enough money.	Médico de la Clínica\nNo puedo curar un catarro o\nun envenenamiento si no \ntenéis dinero.
  Mayor of Furni\nOh! I couldn't sit still.\nI was just pacing around\nwaiting for you!	 Alcalde de Furni\n¡Ah! No podía quedarme quieto.\n¡Estaba dando vueltas\nesperándoos!
 Mayor of Furni\nThe story of your heroic deeds\nin Tiberoa has reached us here\nin {a705}Furni{a700}!\nIt is wonderful what you did!	Alcalde de Furni\n¡Las noticias de vuestras hazañas  \nen Tiberoa han llegado aquí \na {a708}Furni{a700}!\n¡Habéis hecho algo maravilloso!
@@ -9155,7 +9155,7 @@ Second Sacred Sister Luanna\nThe answer to your question....\nYou may find out t
 {b009}Someday, something will\nhappen, and if you cannot chasten\nyour insanity, I wonder if you\nwill be able to endure it, given\nthe meagerness of your spirit?	{b005}Algún día ocurrirá algo \ny si no logras controlar tu  \nlocura, no sé si podrás  \nsoportarlo, dada la debilidad\nde tu espíritu.
 {b000}Dart!?	{b000}¿Dart?
 Dart\nI ... I'm fine.	Dart\nEstoy bien.
-{b000}{a708}Owner of Hotel\n{a700}50G per night. Wanna stay?\nWalk away\nStay one night	{b000}Posadero\nSon {a708}3!G{a700} por noche. ¿Os quedáis?\nOs vais.\nOs quedáis una noche.
+{b000}{a708}Owner of Hotel\n{a700}50G per night. Wanna stay?\nWalk away\nStay one night	{b000}Posadero\nSon {a708}50G{a700} por noche. ¿Os quedáis?\nOs vais.\nOs quedáis una noche.
 {b000}Owner of Hotel\nSorry, you don't have\nenough money.	{b000}Posadero\nLo siento, no tenéis  \ndinero.
 {b000}Owner of Hotel\nYou don't have enough money.	{b000}Posadero\nNo tenéis dinero.
 {a500}We came from Serdio to see the\n{a705}Crystal Palace{a700}.	{a500}Venimos de Serdio para ver el\n{a708}Palacio de Cristal{a700}.
@@ -9172,7 +9172,7 @@ Dart\nI ... I'm fine.	Dart\nEstoy bien.
 {b000}I don't like the Dragons or monsters\nin the {a705}Evergreen Forest{a700}.\nI want to go home.	{b000}No me gustan los dragones ni los\nmonstruos del {a708}Bosque Verde{a700}.\nQuiero irme a casa.
 {b000}It seems there is an upstairs too.\nBut it is not used.	{b000}Creo que aquí también hay un piso de\narriba, pero no se utiliza.
 {b000}This is well maintained.	{b000}Esto está bien conservado.
-{b000}{a708}Owner of Hotel\n{a700}50G per night. Stay?\nWalk away\nStay one night	{b000}Posadero\nSon {a708}3!G{a700} por noche. ¿Os quedáis?\nOs vais.\nOs quedáis una noche.
+{b000}{a708}Owner of Hotel\n{a700}50G per night. Stay?\nWalk away\nStay one night	{b000}Posadero\nSon {a708}50G{a700} por noche. ¿Os quedáis?\nOs vais.\nOs quedáis una noche.
 Owner of Hotel\nYou don't have enough money.	Posadero\nNo tenéis dinero.
 {b000}(She is in deep sleep.\nI'll leave her alone.)	{b000}%Está muy dormida.\nNo la molestes.&
 {b000}(I wish I hadn't lost control\nof myself in anger.\nWink, I'm sorry.)	{b000}%Ojalá no hubiese perdido \nlos nervios.\nWink, lo siento.&
@@ -9207,7 +9207,7 @@ Owner of Hotel\nYou don't have enough money.	Posadero\nNo tenéis dinero.
 {b000}I am very worried because that\nmysterious man could do mysterious\nthings to her.	{b000}Estoy my preocupado, porque \nese hombre misterioso podría hacerle\ncosas misteriosas.
 {a500}Girls!!\nDon't say such silly things in front\nof her boyfriend!!	{a500}¡Chicas!\n¡No digáis esas tonterías \ndelante de su novio!
 {b000}Don't worry.\nMiss Shana must be safe!\nShe must be waiting for you!	{b000}Tranquilo.\n¡Shana debe estar a salvo!\n¡Debe estar esperándote!
-{b000}{a708}Doctor at Clinic\n{a700}It's 50G per treatment!\nWalk away\nGet treated	{b000}Médico de la Clínica\nSon {a708}3!G{a700} por tratamiento.\nOs vais.\nRecibís el tratamiento.
+{b000}{a708}Doctor at Clinic\n{a700}It's 50G per treatment!\nWalk away\nGet treated	{b000}Médico de la Clínica\nSon {a708}50G{a700} por tratamiento.\nOs vais.\nRecibís el tratamiento.
 {b000}Doctor at Clinic\nJust because it looks like a\nshack doesn't mean you can get\na discount! It still works\njust fine!	{b000}Médico de la Clínica\nEl que parezca una choza\nno significa que os haga \ndescuento. Funciona muy \nbien.
 {a500}It was 20 years ago. We had a clinic\nhere. The owner of the hotel kept\nthings up!	{a500}Fue hace 20 años. Teníamos una\nclínica aquí. ¡El dueño del hotel\nllevaba las cosas!
 {b000}I am grateful to the owner of the\nhotel and I want to help heal you.	{b000}Le estoy agradecido al dueño del \nhotel y quiero ayudarte a curarte.
@@ -9254,7 +9254,7 @@ Owner of Hotel\nYou don't have enough money.	Posadero\nNo tenéis dinero.
 {b000}I wonder if I should run to\n{a705}Furni{a700} with my important books.	{b000}No sé si fugarme a Furni{a700} \n{a708}con mis libros más importantes.
 {b000}I wonder if he read all of this?\nIf so, it is amazing.	{b000}¿Habrá leído todo esto?\nSi lo ha hecho, es asombroso.
 {b000}It's an enormous amount of books.	{b000}Es una cantidad de libros enorme.
-{b000}{a708}Doctor at Clinic\n{a700}The treatment is 50G!\nWalk away\nGet treated	{b000}Médico de la Clínica\n¡El tratamiento son {a708}3!G{a700}!\nOs vais.\nRecibís el tratamiento.
+{b000}{a708}Doctor at Clinic\n{a700}The treatment is 50G!\nWalk away\nGet treated	{b000}Médico de la Clínica\n¡El tratamiento son {a708}50G{a700}!\nOs vais.\nRecibís el tratamiento.
 {b000}Doctor at Clinic\nJust because you don't have\nmoney doesn't necessarily\nmean you can get a discount!	{b000}Médico de la Clínica\n¡El que no tengáis dinero\nno significa que os\nhaga descuento!
 {b000}Doctor at Clinic\nJust because the city is in a\nmess, doesn't necessarily\nmean you can get a discount!	{b000}Médico de la clínica\n¡El que la ciudad esté hecha un\ndesastre no significa que \nos haga descuento!
 {a500}Yeepee! Yeepee!	{a500}¡Yeepee! ¡Yeepee!
@@ -11334,7 +11334,7 @@ Dart\nShall we go?	Dart\n¿Nos vamos?
 {a500}Immortality is a magic that goes\nagainst the law of nature. It is a\nmagic of solitude that turns you\ninto a being who is abandoned\nby the world.	{a500}La inmortalidad es una magia que va\ncontra las leyes de la naturaleza.\nUna magia solitaria que te convierte\nen un ser abandonado por el mundo.
 {b000}Immortality brings unhappiness.\nYou realize it seeing Rose,\ndon't you?	{b000}La inmortalidad trae la tristeza.\nLo comprendéis al ver a Rose, \n¿verdad?
  Miranda\nIt's not true.\nThe reason why I hate roses\nis because I see my mother\nin roses.	 Miranda\nNo es cierto. \nOdio las rosas porque veo\na mi madre en ellas.
-1 : ~ , 2 ? 0 , Albert\nSo, we are leaving in the\nmorning.	8 $ 6 0 9 % 7 0 Albert\nEntonces, ¿salimos por la \nmañana ?
+1 : ~ , 2 ? 0 , Albert\nSo, we are leaving in the\nmorning.	8 $ 6 2 9 % 7 2 Albert\nEntonces, ¿salimos por la \nmañana ?
 Dart\nWhat are you doing here?	Dart\n¿Qué haces tú aquí?
 Kongol\nWe don't know what will happen\nin ancient city of Winglies.\nWe need strong weapon.	Kongol\nNo saber qué pasar en \nciudad antigua de Alados.\nNecesitar arma fuerte.
 Kongol\nKongol doesn't care about\nleader of creatures.\nKongol goes with you to the end.	Kongol\nA Kongol no importar líder \nde criaturas. Kongol ir con\nvosotros hasta el final.
@@ -12329,7 +12329,7 @@ Dart\n{a705}Moon That Never Sets{a700}....\nIt is spreading poison all\nover the
 {a500}Dart\nThat's right!\nWe are still alive!	{a500}Dart\n¡Exacto!\n¡Seguimos vivos!
 {a500}Dart\nLet's go! Must\nstop my father!	{a500}Dart\n¡Vamos! ¡Hay que\ndetener a mi padre!
 {b000}Wow!{b001}?	{b000}¡Guau{b001}!
-{a500}{a708}Doctor at Clinic\n{a700}50G per treatment.\n{b000}Walk away\nGet treated	{a500}Médico\nSon {a708}3!G{a700} por tratamiento.\n{b000}Te vas.\nRecibes tratamiento.
+{a500}{a708}Doctor at Clinic\n{a700}50G per treatment.\n{b000}Walk away\nGet treated	{a500}Médico\nSon {a708}50G{a700} por tratamiento.\n{b000}Te vas.\nRecibes tratamiento.
 {a500}Doctor at Clinic\nYou don't have enough money.	{a500}Médico\nNo tenéis dinero.
 {a500}Dart\nIs this a forest?	{a500}Dart\n¿Esto es un bosque?
 {a500}Albert\nI thought we stepped into\nthe moon.	{a500}Albert\nCreía que estábamos en \nla luna.
@@ -12547,7 +12547,7 @@ Kongol\n{a500}I have something to do!\nI go now!	Kongol\n{a500}¡Yo tener algo q
 {a500}Dart\nThat's right.\nLet's go out to the town now.	{a500}Dart\nEs verdad.\nSalgamos al pueblo.
 {a500}{a708}Man at Weapon Shop\n{a700}Wanna survive? Buy good weapons!\n{b000}Don't buy\nBuy something	{a500}Hombre en tienda de armas\n¿Queréis sobrevivir? ¡Comprad armas!\n{b000}No compras.\nCompras algo.
 {a500}{a708}Woman at Item Shop\n{a700}Items are important.\n{b000}Don't buy.\nBuy something.	{a500}Mujer en tienda de objetos\nLos objetos son importantes.\n{b000}No compras.\nCompras algo.
-{a500}{a708}Owner of Hotel\n{a700}50G per night.?\n{b000}Walk away\nStay one night	{a500}Posadero\nSon {a708}3!G{a700} por noche.\n{b000}Te vas.\nTe quedas una noche.
+{a500}{a708}Owner of Hotel\n{a700}50G per night.?\n{b000}Walk away\nStay one night	{a500}Posadero\nSon {a708}50G{a700} por noche.\n{b000}Te vas.\nTe quedas una noche.
 {a500}Guard\nA female is missing. Please look\nfor her. Until we find her,\nthis place is closed.	{a500}Guardia\nHa desaparecido una mujer. Por favor\nbúsquenla. Hasta que la encontremos,\neste sitio está cerrado.
 {a500}Owner of Hotel\nYou don't have enough money.	{a500}Posadero\nNo tenéis dinero.
 {a500}???????\n*Hiccup*\nI am a son of the most wealthy\nhouse in this town. *hiccup*\nCome on, I'll treat you to Spirits.	{a500}¿¿¿???\n*Hipo*\nSoy hijo de la familia más rica\nde este pueblo. *hipo*\nVamos, os invito a una copa.
@@ -12636,7 +12636,7 @@ Kongol\n{a500}I have something to do!\nI go now!	Kongol\n{a500}¡Yo tener algo q
 {a500}Rose\nWe gotta hurry or Zieg will get\nthere first.	{a500}Rose\nHay que darse prisa o Zieg llegará \nprimero.
 {a500}Dart\nWell, we cannot go by boat.\nWe gotta find some other way.	{a500}Dart\nNo podemos ir por barco.\nHabrá que encontrar otra forma.
 {a500}Event\n"Description of Wingly cities\nby Rose"	{a500}Evento\n"Descripción de las Ciudades de\nlos Alados por Rose"
-{b001}1 {a705}Forbidden Land\n{a700}2 {a705}Birth City Crystal Palace\n{a700}3 {a705}Death City Mayfil\n{a700}4 {a705}Law City Zenebatos\n{a700}5 {a705}Magical City Aglis\n{a700}6 Quit	{b001}1 {a708}Tierra Prohibida\n{a700}2 {a708}Pal. de Cristal Ciudad Nacimiento\n{a700}3 {a708}Ciudad de la Muerte Mayfil\n{a700}4 {a708}Ciudad de la Ley Zenebatos\n{a700}5 {a708}Ciudad Mágica Aglis\n{a700}6 Salir
+{b001}1 {a705}Forbidden Land\n{a700}2 {a705}Birth City Crystal Palace\n{a700}3 {a705}Death City Mayfil\n{a700}4 {a705}Law City Zenebatos\n{a700}5 {a705}Magical City Aglis\n{a700}6 Quit	{b001}3 {a708}Tierra Prohibida\n{a700}4 {a708}Pal. de Cristal Ciudad Nacimiento\n{a700}5 {a708}Ciudad de la Muerte Mayfil\n{a700}6 {a708}Ciudad de la Ley Zenebatos\n{a700}5 {a708}Ciudad Mágica Aglis\n{a700}6 Salir
  Dart\nWhere are we...?\nWhat on earth has happened!?	 Dart\n¿Dónde estamos?\n¿Qué diablos ha pasado?
  9 9 9 9 9 Dart\nWhere are we...?\nWhat on earth has happened!?	 E E E E E Dart\n¿Dónde estamos?\n¿Qué diablos ha pasado?
  9 9 9 9 9 9 9 Dart\nWhere are we...?\nWhat on earth has happened!?	 E E E E E E E Dart\n¿Dónde estamos?\n¿Qué diablos ha pasado?
